@@ -1,0 +1,117 @@
+import { Character } from '@/types/character';
+import vietHanData from '@/data/viet-han.json';
+
+/**
+ * Service đơn giản để tìm kiếm chữ Hán bằng tiếng Việt
+ * Dữ liệu tự tạo 100 từ phổ biến nhất
+ */
+
+const dictionary: Character[] = vietHanData as Character[];
+
+export const chineseAPI = {
+  /**
+   * Tìm kiếm chữ Hán theo tiếng Việt
+   */
+  async searchCharacter(query: string): Promise<Character[]> {
+    try {
+      if (!query.trim()) {
+        return [];
+      }
+
+      // Simulate delay
+      await new Promise(resolve => setTimeout(resolve, 200));
+
+      const searchTerm = query.trim().toLowerCase();
+      const results: { entry: Character; score: number }[] = [];
+
+      for (const entry of dictionary) {
+        let score = 0;
+        let matched = false;
+
+        // Tìm theo chữ Hán
+        if (entry.character === query) {
+          score = 1000;
+          matched = true;
+        } else if (entry.character.includes(query)) {
+          score = 900;
+          matched = true;
+        }
+        
+        // Tìm theo tiếng Việt
+        if (!matched) {
+          const vietnamese = entry.vietnamese.toLowerCase();
+          const viWords = vietnamese.split(/[,;]/).map(w => w.trim());
+          
+          // Exact match
+          if (viWords.includes(searchTerm)) {
+            score = 950;
+            matched = true;
+          }
+          // Starts with
+          else if (viWords.some(w => w.startsWith(searchTerm))) {
+            score = 900;
+            matched = true;
+          }
+          // Contains
+          else if (vietnamese.includes(searchTerm)) {
+            score = 850;
+            matched = true;
+          }
+        }
+        
+        // Tìm theo Pinyin
+        if (!matched) {
+          const pinyin = entry.pinyin.toLowerCase().replace(/\s+/g, '');
+          const pinyinSpaced = entry.pinyin.toLowerCase();
+          
+          if (pinyin === searchTerm || pinyinSpaced === searchTerm) {
+            score = 800;
+            matched = true;
+          } else if (pinyin.includes(searchTerm) || pinyinSpaced.includes(searchTerm)) {
+            score = 750;
+            matched = true;
+          }
+        }
+
+        if (matched) {
+          results.push({ entry, score });
+        }
+      }
+
+      // Sắp xếp theo score
+      results.sort((a, b) => b.score - a.score);
+
+      return results.map(r => r.entry);
+    } catch (error) {
+      console.error('Error searching:', error);
+      return [];
+    }
+  },
+
+  /**
+   * Lấy thông tin chi tiết của 1 chữ Hán
+   */
+  async getCharacterDetail(character: string): Promise<Character | null> {
+    try {
+      const results = await this.searchCharacter(character);
+      return results.length > 0 ? results[0] : null;
+    } catch (error) {
+      console.error('Error fetching character detail:', error);
+      return null;
+    }
+  },
+
+  /**
+   * Lấy tất cả chữ Hán (cho trang Home)
+   */
+  getAllCharacters(): Character[] {
+    return dictionary;
+  },
+
+  /**
+   * Lấy tổng số từ
+   */
+  getTotalEntries(): number {
+    return dictionary.length;
+  }
+};

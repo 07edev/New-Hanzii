@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "1",
+    "character": "你",
+    "pinyin": "nǐ",
+    "vietnamese": "bạn, ngươi",
+    "example": "你好 (nǐ hǎo) - xin chào"
+  },
+  {
+    "id": "2",
+    "character": "我",
+    "pinyin": "wǒ",
+    "vietnamese": "tôi, ta",
+    "example": "我爱你 (wǒ ài nǐ) - tôi yêu bạn"
+  },
+  {
+    "id": "3",
+    "character": "好",
+    "pinyin": "hǎo",
+    "vietnamese": "tốt, đẹp, hay",
+    "example": "很好 (hěn hǎo) - rất tốt"
+  },
+  {
+    "id": "4",
+    "character": "爱",
+    "pinyin": "ài",
+    "vietnamese": "yêu, thương",
+    "example": "爱情 (ài qíng) - tình yêu"
+  },
+  {
+    "id": "5",
+    "character": "是",
+    "pinyin": "shì",
+    "vietnamese": "là",
+    "example": "我是学生 (wǒ shì xué shēng) - tôi là học sinh"
+  },
+  {
+    "id": "6",
+    "character": "人",
+    "pinyin": "rén",
+    "vietnamese": "người",
+    "example": "好人 (hǎo rén) - người tốt"
+  },
+  {
+    "id": "7",
+    "character": "大",
+    "pinyin": "dà",
+    "vietnamese": "to, lớn",
+    "example": "大学 (dà xué) - đại học"
+  },
+  {
+    "id": "8",
+    "character": "小",
+    "pinyin": "xiǎo",
+    "vietnamese": "nhỏ, bé",
+    "example": "小孩 (xiǎo hái) - trẻ con"
+  },
+  {
+    "id": "9",
+    "character": "天",
+    "pinyin": "tiān",
+    "vietnamese": "trời, ngày",
+    "example": "今天 (jīn tiān) - hôm nay"
+  },
+  {
+    "id": "10",
+    "character": "中",
+    "pinyin": "zhōng",
+    "vietnamese": "giữa, trung",
+    "example": "中国 (zhōng guó) - Trung Quốc"
+  },
+  {
+    "id": "11",
+    "character": "国",
+    "pinyin": "guó",
+    "vietnamese": "nước, quốc gia",
+    "example": "中国 (zhōng guó) - Trung Quốc"
+  },
+  {
+    "id": "12",
+    "character": "学",
+    "pinyin": "xué",
+    "vietnamese": "học",
+    "example": "学习 (xué xí) - học tập"
+  },
+  {
+    "id": "13",
+    "character": "生",
+    "pinyin": "shēng",
+    "vietnamese": "sinh, sống",
+    "example": "学生 (xué shēng) - học sinh"
+  },
+  {
+    "id": "14",
+    "character": "吃",
+    "pinyin": "chī",
+    "vietnamese": "ăn",
+    "example": "吃饭 (chī fàn) - ăn cơm"
+  },
+  {
+    "id": "15",
+    "character": "喝",
+    "pinyin": "hē",
+    "vietnamese": "uống",
+    "example": "喝水 (hē shuǐ) - uống nước"
+  },
+  {
+    "id": "16",
+    "character": "水",
+    "pinyin": "shuǐ",
+    "vietnamese": "nước",
+    "example": "喝水 (hē shuǐ) - uống nước"
+  },
+  {
+    "id": "17",
+    "character": "饭",
+    "pinyin": "fàn",
+    "vietnamese": "cơm, bữa ăn",
+    "example": "吃饭 (chī fàn) - ăn cơm"
+  },
+  {
+    "id": "18",
+    "character": "书",
+    "pinyin": "shū",
+    "vietnamese": "sách",
+    "example": "看书 (kàn shū) - đọc sách"
+  },
+  {
+    "id": "19",
+    "character": "看",
+    "pinyin": "kàn",
+    "vietnamese": "nhìn, xem, đọc",
+    "example": "看书 (kàn shū) - đọc sách"
+  },
+  {
+    "id": "20",
+    "character": "去",
+    "pinyin": "qù",
+    "vietnamese": "đi",
+    "example": "去学校 (qù xué xiào) - đi học"
+  },
+  {
+    "id": "21",
+    "character": "来",
+    "pinyin": "lái",
+    "vietnamese": "đến, lại",
+    "example": "来吧 (lái ba) - đến đi"
+  },
+  {
+    "id": "22",
+    "character": "有",
+    "pinyin": "yǒu",
+    "vietnamese": "có",
+    "example": "我有书 (wǒ yǒu shū) - tôi có sách"
+  },
+  {
+    "id": "23",
+    "character": "没",
+    "pinyin": "méi",
+    "vietnamese": "không, chưa",
+    "example": "没有 (méi yǒu) - không có"
+  },
+  {
+    "id": "24",
+    "character": "会",
+    "pinyin": "huì",
+    "vietnamese": "biết, sẽ",
+    "example": "我会说中文 (wǒ huì shuō zhōng wén) - tôi biết nói tiếng Trung"
+  },
+  {
+    "id": "25",
+    "character": "说",
+    "pinyin": "shuō",
+    "vietnamese": "nói",
+    "example": "说话 (shuō huà) - nói chuyện"
+  },
+  {
+    "id": "26",
+    "character": "听",
+    "pinyin": "tīng",
+    "vietnamese": "nghe",
+    "example": "听音乐 (tīng yīn yuè) - nghe nhạc"
+  },
+  {
+    "id": "27",
+    "character": "写",
+    "pinyin": "xiě",
+    "vietnamese": "viết",
+    "example": "写字 (xiě zì) - viết chữ"
+  },
+  {
+    "id": "28",
+    "character": "做",
+    "pinyin": "zuò",
+    "vietnamese": "làm",
+    "example": "做作业 (zuò zuò yè) - làm bài tập"
+  },
+  {
+    "id": "29",
+    "character": "买",
+    "pinyin": "mǎi",
+    "vietnamese": "mua",
+    "example": "买东西 (mǎi dōng xi) - mua đồ"
+  },
+  {
+    "id": "30",
+    "character": "卖",
+    "pinyin": "mài",
+    "vietnamese": "bán",
+    "example": "卖书 (mài shū) - bán sách"
+  },
+  {
+    "id": "31",
+    "character": "钱",
+    "pinyin": "qián",
+    "vietnamese": "tiền",
+    "example": "多少钱 (duō shǎo qián) - bao nhiêu tiền"
+  },
+  {
+    "id": "32",
+    "character": "一",
+    "pinyin": "yī",
+    "vietnamese": "một",
+    "example": "一个人 (yī gè rén) - một người"
+  },
+  {
+    "id": "33",
+    "character": "二",
+    "pinyin": "èr",
+    "vietnamese": "hai",
+    "example": "二月 (èr yuè) - tháng hai"
+  },
+  {
+    "id": "34",
+    "character": "三",
+    "pinyin": "sān",
+    "vietnamese": "ba",
+    "example": "三天 (sān tiān) - ba ngày"
+  },
+  {
+    "id": "35",
+    "character": "四",
+    "pinyin": "sì",
+    "vietnamese": "bốn",
+    "example": "四月 (sì yuè) - tháng tư"
+  },
+  {
+    "id": "36",
+    "character": "五",
+    "pinyin": "wǔ",
+    "vietnamese": "năm",
+    "example": "五个 (wǔ gè) - năm cái"
+  },
+  {
+    "id": "37",
+    "character": "六",
+    "pinyin": "liù",
+    "vietnamese": "sáu",
+    "example": "六月 (liù yuè) - tháng sáu"
+  },
+  {
+    "id": "38",
+    "character": "七",
+    "pinyin": "qī",
+    "vietnamese": "bảy",
+    "example": "七天 (qī tiān) - bảy ngày"
+  },
+  {
+    "id": "39",
+    "character": "八",
+    "pinyin": "bā",
+    "vietnamese": "tám",
+    "example": "八月 (bā yuè) - tháng tám"
+  },
+  {
+    "id": "40",
+    "character": "九",
+    "pinyin": "jiǔ",
+    "vietnamese": "chín",
+    "example": "九点 (jiǔ diǎn) - chín giờ"
+  },
+  {
+    "id": "41",
+    "character": "十",
+    "pinyin": "shí",
+    "vietnamese": "mười",
+    "example": "十分 (shí fēn) - mười phút"
+  },
+  {
+    "id": "42",
+    "character": "百",
+    "pinyin": "bǎi",
+    "vietnamese": "trăm",
+    "example": "一百 (yī bǎi) - một trăm"
+  },
+  {
+    "id": "43",
+    "character": "千",
+    "pinyin": "qiān",
+    "vietnamese": "nghìn",
+    "example": "一千 (yī qiān) - một nghìn"
+  },
+  {
+    "id": "44",
+    "character": "万",
+    "pinyin": "wàn",
+    "vietnamese": "vạn, mười nghìn",
+    "example": "一万 (yī wàn) - mười nghìn"
+  },
+  {
+    "id": "45",
+    "character": "家",
+    "pinyin": "jiā",
+    "vietnamese": "nhà, gia đình",
+    "example": "回家 (huí jiā) - về nhà"
+  },
+  {
+    "id": "46",
+    "character": "朋友",
+    "pinyin": "péng yǒu",
+    "vietnamese": "bạn bè",
+    "example": "我的朋友 (wǒ de péng yǒu) - bạn của tôi"
+  },
+  {
+    "id": "47",
+    "character": "老师",
+    "pinyin": "lǎo shī",
+    "vietnamese": "giáo viên, thầy cô",
+    "example": "我的老师 (wǒ de lǎo shī) - giáo viên của tôi"
+  },
+  {
+    "id": "48",
+    "character": "医生",
+    "pinyin": "yī shēng",
+    "vietnamese": "bác sĩ",
+    "example": "他是医生 (tā shì yī shēng) - anh ấy là bác sĩ"
+  },
+  {
+    "id": "49",
+    "character": "时间",
+    "pinyin": "shí jiān",
+    "vietnamese": "thời gian",
+    "example": "没有时间 (méi yǒu shí jiān) - không có thời gian"
+  },
+  {
+    "id": "50",
+    "character": "今天",
+    "pinyin": "jīn tiān",
+    "vietnamese": "hôm nay",
+    "example": "今天很热 (jīn tiān hěn rè) - hôm nay nóng quá"
+  },
+  {
+    "id": "51",
+    "character": "明天",
+    "pinyin": "míng tiān",
+    "vietnamese": "ngày mai",
+    "example": "明天见 (míng tiān jiàn) - hẹn gặp ngày mai"
+  },
+  {
+    "id": "52",
+    "character": "昨天",
+    "pinyin": "zuó tiān",
+    "vietnamese": "hôm qua",
+    "example": "昨天我去学校 (zuó tiān wǒ qù xué xiào) - hôm qua tôi đi học"
+  },
+  {
+    "id": "53",
+    "character": "年",
+    "pinyin": "nián",
+    "vietnamese": "năm",
+    "example": "今年 (jīn nián) - năm nay"
+  },
+  {
+    "id": "54",
+    "character": "月",
+    "pinyin": "yuè",
+    "vietnamese": "tháng, mặt trăng",
+    "example": "一月 (yī yuè) - tháng một"
+  },
+  {
+    "id": "55",
+    "character": "日",
+    "pinyin": "rì",
+    "vietnamese": "ngày, mặt trời",
+    "example": "今日 (jīn rì) - hôm nay"
+  },
+  {
+    "id": "56",
+    "character": "上",
+    "pinyin": "shàng",
+    "vietnamese": "trên, lên",
+    "example": "上学 (shàng xué) - đi học"
+  },
+  {
+    "id": "57",
+    "character": "下",
+    "pinyin": "xià",
+    "vietnamese": "dưới, xuống",
+    "example": "下雨 (xià yǔ) - mưa"
+  },
+  {
+    "id": "58",
+    "character": "前",
+    "pinyin": "qián",
+    "vietnamese": "trước",
+    "example": "前面 (qián miàn) - phía trước"
+  },
+  {
+    "id": "59",
+    "character": "后",
+    "pinyin": "hòu",
+    "vietnamese": "sau",
+    "example": "后面 (hòu miàn) - phía sau"
+  },
+  {
+    "id": "60",
+    "character": "左",
+    "pinyin": "zuǒ",
+    "vietnamese": "trái",
+    "example": "左边 (zuǒ biān) - bên trái"
+  },
+  {
+    "id": "61",
+    "character": "右",
+    "pinyin": "yòu",
+    "vietnamese": "phải",
+    "example": "右边 (yòu biān) - bên phải"
+  },
+  {
+    "id": "62",
+    "character": "这",
+    "pinyin": "zhè",
+    "vietnamese": "này",
+    "example": "这个 (zhè gè) - cái này"
+  },
+  {
+    "id": "63",
+    "character": "那",
+    "pinyin": "nà",
+    "vietnamese": "kia, đó",
+    "example": "那个 (nà gè) - cái kia"
+  },
+  {
+    "id": "64",
+    "character": "哪",
+    "pinyin": "nǎ",
+    "vietnamese": "nào, đâu",
+    "example": "哪里 (nǎ lǐ) - ở đâu"
+  },
+  {
+    "id": "65",
+    "character": "谁",
+    "pinyin": "shéi",
+    "vietnamese": "ai",
+    "example": "你是谁 (nǐ shì shéi) - bạn là ai"
+  },
+  {
+    "id": "66",
+    "character": "什么",
+    "pinyin": "shén me",
+    "vietnamese": "gì, cái gì",
+    "example": "这是什么 (zhè shì shén me) - đây là cái gì"
+  },
+  {
+    "id": "67",
+    "character": "怎么",
+    "pinyin": "zěn me",
+    "vietnamese": "làm sao, thế nào",
+    "example": "怎么办 (zěn me bàn) - làm thế nào"
+  },
+  {
+    "id": "68",
+    "character": "为什么",
+    "pinyin": "wèi shén me",
+    "vietnamese": "tại sao",
+    "example": "为什么不去 (wèi shén me bú qù) - tại sao không đi"
+  },
+  {
+    "id": "69",
+    "character": "多少",
+    "pinyin": "duō shǎo",
+    "vietnamese": "bao nhiêu",
+    "example": "多少钱 (duō shǎo qián) - bao nhiêu tiền"
+  },
+  {
+    "id": "70",
+    "character": "几",
+    "pinyin": "jǐ",
+    "vietnamese": "mấy",
+    "example": "几点 (jǐ diǎn) - mấy giờ"
+  },
+  {
+    "id": "71",
+    "character": "都",
+    "pinyin": "dōu",
+    "vietnamese": "đều",
+    "example": "都好 (dōu hǎo) - đều tốt"
+  },
+  {
+    "id": "72",
+    "character": "很",
+    "pinyin": "hěn",
+    "vietnamese": "rất",
+    "example": "很好 (hěn hǎo) - rất tốt"
+  },
+  {
+    "id": "73",
+    "character": "太",
+    "pinyin": "tài",
+    "vietnamese": "quá",
+    "example": "太好了 (tài hǎo le) - tuyệt quá"
+  },
+  {
+    "id": "74",
+    "character": "不",
+    "pinyin": "bù",
+    "vietnamese": "không",
+    "example": "不好 (bù hǎo) - không tốt"
+  },
+  {
+    "id": "75",
+    "character": "也",
+    "pinyin": "yě",
+    "vietnamese": "cũng",
+    "example": "我也是 (wǒ yě shì) - tôi cũng vậy"
+  },
+  {
+    "id": "76",
+    "character": "还",
+    "pinyin": "hái",
+    "vietnamese": "còn",
+    "example": "还有 (hái yǒu) - còn có"
+  },
+  {
+    "id": "77",
+    "character": "就",
+    "pinyin": "jiù",
+    "vietnamese": "liền, ngay",
+    "example": "就这样 (jiù zhè yàng) - cứ thế"
+  },
+  {
+    "id": "78",
+    "character": "可以",
+    "pinyin": "kě yǐ",
+    "vietnamese": "có thể",
+    "example": "可以吗 (kě yǐ ma) - có được không"
+  },
+  {
+    "id": "79",
+    "character": "能",
+    "pinyin": "néng",
+    "vietnamese": "có thể",
+    "example": "能说中文吗 (néng shuō zhōng wén ma) - có thể nói tiếng Trung không"
+  },
+  {
+    "id": "80",
+    "character": "要",
+    "pinyin": "yào",
+    "vietnamese": "muốn, cần",
+    "example": "我要水 (wǒ yào shuǐ) - tôi muốn nước"
+  },
+  {
+    "id": "81",
+    "character": "想",
+    "pinyin": "xiǎng",
+    "vietnamese": "nghĩ, muốn",
+    "example": "我想你 (wǒ xiǎng nǐ) - tôi nhớ bạn"
+  },
+  {
+    "id": "82",
+    "character": "知道",
+    "pinyin": "zhī dào",
+    "vietnamese": "biết",
+    "example": "我知道 (wǒ zhī dào) - tôi biết"
+  },
+  {
+    "id": "83",
+    "character": "懂",
+    "pinyin": "dǒng",
+    "vietnamese": "hiểu",
+    "example": "我懂了 (wǒ dǒng le) - tôi hiểu rồi"
+  },
+  {
+    "id": "84",
+    "character": "谢谢",
+    "pinyin": "xiè xiè",
+    "vietnamese": "cảm ơn",
+    "example": "谢谢你 (xiè xiè nǐ) - cảm ơn bạn"
+  },
+  {
+    "id": "85",
+    "character": "对不起",
+    "pinyin": "duì bu qǐ",
+    "vietnamese": "xin lỗi",
+    "example": "对不起，我错了 (duì bu qǐ, wǒ cuò le) - xin lỗi, tôi sai rồi"
+  },
+  {
+    "id": "86",
+    "character": "再见",
+    "pinyin": "zài jiàn",
+    "vietnamese": "tạm biệt",
+    "example": "明天再见 (míng tiān zài jiàn) - hẹn gặp lại ngày mai"
+  },
+  {
+    "id": "87",
+    "character": "欢迎",
+    "pinyin": "huān yíng",
+    "vietnamese": "chào mừng",
+    "example": "欢迎你 (huān yíng nǐ) - chào mừng bạn"
+  },
+  {
+    "id": "88",
+    "character": "请",
+    "pinyin": "qǐng",
+    "vietnamese": "xin mời",
+    "example": "请坐 (qǐng zuò) - mời ngồi"
+  },
+  {
+    "id": "89",
+    "character": "高兴",
+    "pinyin": "gāo xìng",
+    "vietnamese": "vui, hạnh phúc",
+    "example": "很高兴 (hěn gāo xìng) - rất vui"
+  },
+  {
+    "id": "90",
+    "character": "快乐",
+    "pinyin": "kuài lè",
+    "vietnamese": "vui vẻ, hạnh phúc",
+    "example": "生日快乐 (shēng rì kuài lè) - chúc mừng sinh nhật"
+  },
+  {
+    "id": "91",
+    "character": "漂亮",
+    "pinyin": "piào liang",
+    "vietnamese": "đẹp",
+    "example": "很漂亮 (hěn piào liang) - rất đẹp"
+  },
+  {
+    "id": "92",
+    "character": "帅",
+    "pinyin": "shuài",
+    "vietnamese": "đẹp trai",
+    "example": "很帅 (hěn shuài) - rất đẹp trai"
+  },
+  {
+    "id": "93",
+    "character": "热",
+    "pinyin": "rè",
+    "vietnamese": "nóng",
+    "example": "今天很热 (jīn tiān hěn rè) - hôm nay nóng quá"
+  },
+  {
+    "id": "94",
+    "character": "冷",
+    "pinyin": "lěng",
+    "vietnamese": "lạnh",
+    "example": "天气很冷 (tiān qì hěn lěng) - thời tiết lạnh quá"
+  },
+  {
+    "id": "95",
+    "character": "红",
+    "pinyin": "hóng",
+    "vietnamese": "đỏ",
+    "example": "红色 (hóng sè) - màu đỏ"
+  },
+  {
+    "id": "96",
+    "character": "白",
+    "pinyin": "bái",
+    "vietnamese": "trắng",
+    "example": "白色 (bái sè) - màu trắng"
+  },
+  {
+    "id": "97",
+    "character": "黑",
+    "pinyin": "hēi",
+    "vietnamese": "đen",
+    "example": "黑色 (hēi sè) - màu đen"
+  },
+  {
+    "id": "98",
+    "character": "黄",
+    "pinyin": "huáng",
+    "vietnamese": "vàng",
+    "example": "黄色 (huáng sè) - màu vàng"
+  },
+  {
+    "id": "99",
+    "character": "蓝",
+    "pinyin": "lán",
+    "vietnamese": "xanh dương",
+    "example": "蓝色 (lán sè) - màu xanh dương"
+  },
+  {
+    "id": "100",
+    "character": "绿",
+    "pinyin": "lǜ",
+    "vietnamese": "xanh lá",
+    "example": "绿色 (lǜ sè) - màu xanh lá"
+  },
+  {
+    "id": "101",
+    "character": "工作",
+    "pinyin": "gōng zuò",
+    "vietnamese": "làm việc, công việc",
+    "example": "我在工作 (wǒ zài gōng zuò) - tôi đang làm việc"
+  },
+  {
+    "id": "102",
+    "character": "休息",
+    "pinyin": "xiū xi",
+    "vietnamese": "nghỉ ngơi",
+    "example": "休息一下 (xiū xi yí xià) - nghỉ ngơi một chút"
+  },
+  {
+    "id": "103",
+    "character": "睡觉",
+    "pinyin": "shuì jiào",
+    "vietnamese": "ngủ",
+    "example": "我要睡觉 (wǒ yào shuì jiào) - tôi muốn ngủ"
+  },
+  {
+    "id": "104",
+    "character": "起床",
+    "pinyin": "qǐ chuáng",
+    "vietnamese": "thức dậy",
+    "example": "早上起床 (zǎo shang qǐ chuáng) - sáng dậy"
+  },
+  {
+    "id": "105",
+    "character": "吃早饭",
+    "pinyin": "chī zǎo fàn",
+    "vietnamese": "ăn sáng",
+    "example": "你吃早饭了吗 (nǐ chī zǎo fàn le ma) - bạn ăn sáng chưa"
+  },
+  {
+    "id": "106",
+    "character": "上班",
+    "pinyin": "shàng bān",
+    "vietnamese": "đi làm",
+    "example": "我上班了 (wǒ shàng bān le) - tôi đi làm rồi"
+  },
+  {
+    "id": "107",
+    "character": "下班",
+    "pinyin": "xià bān",
+    "vietnamese": "tan làm",
+    "example": "几点下班 (jǐ diǎn xià bān) - mấy giờ tan làm"
+  },
+  {
+    "id": "108",
+    "character": "回家",
+    "pinyin": "huí jiā",
+    "vietnamese": "về nhà",
+    "example": "我回家了 (wǒ huí jiā le) - tôi về nhà rồi"
+  },
+  {
+    "id": "109",
+    "character": "出门",
+    "pinyin": "chū mén",
+    "vietnamese": "ra ngoài",
+    "example": "出门了 (chū mén le) - ra ngoài rồi"
+  },
+  {
+    "id": "110",
+    "character": "进来",
+    "pinyin": "jìn lái",
+    "vietnamese": "vào đây",
+    "example": "请进来 (qǐng jìn lái) - mời vào"
+  },
+  {
+    "id": "111",
+    "character": "出去",
+    "pinyin": "chū qù",
+    "vietnamese": "ra ngoài",
+    "example": "我要出去 (wǒ yào chū qù) - tôi muốn ra ngoài"
+  },
+  {
+    "id": "112",
+    "character": "走",
+    "pinyin": "zǒu",
+    "vietnamese": "đi",
+    "example": "我们走吧 (wǒ men zǒu ba) - chúng ta đi thôi"
+  },
+  {
+    "id": "113",
+    "character": "跑",
+    "pinyin": "pǎo",
+    "vietnamese": "chạy",
+    "example": "快跑 (kuài pǎo) - chạy nhanh"
+  },
+  {
+    "id": "114",
+    "character": "站",
+    "pinyin": "zhàn",
+    "vietnamese": "đứng",
+    "example": "站起来 (zhàn qǐ lái) - đứng dậy"
+  },
+  {
+    "id": "115",
+    "character": "坐",
+    "pinyin": "zuò",
+    "vietnamese": "ngồi",
+    "example": "请坐 (qǐng zuò) - mời ngồi"
+  },
+  {
+    "id": "116",
+    "character": "躺",
+    "pinyin": "tǎng",
+    "vietnamese": "nằm",
+    "example": "躺下 (tǎng xià) - nằm xuống"
+  },
+  {
+    "id": "117",
+    "character": "找",
+    "pinyin": "zhǎo",
+    "vietnamese": "tìm",
+    "example": "我找你 (wǒ zhǎo nǐ) - tôi tìm bạn"
+  },
+  {
+    "id": "118",
+    "character": "等",
+    "pinyin": "děng",
+    "vietnamese": "đợi",
+    "example": "等一下 (děng yí xià) - đợi một chút"
+  },
+  {
+    "id": "119",
+    "character": "叫",
+    "pinyin": "jiào",
+    "vietnamese": "gọi",
+    "example": "叫我 (jiào wǒ) - gọi tôi"
+  },
+  {
+    "id": "120",
+    "character": "给",
+    "pinyin": "gěi",
+    "vietnamese": "cho",
+    "example": "给你 (gěi nǐ) - cho bạn"
+  },
+  {
+    "id": "121",
+    "character": "拿",
+    "pinyin": "ná",
+    "vietnamese": "cầm, lấy",
+    "example": "拿来 (ná lái) - lấy đến"
+  },
+  {
+    "id": "122",
+    "character": "放",
+    "pinyin": "fàng",
+    "vietnamese": "để",
+    "example": "放这里 (fàng zhè lǐ) - để đây"
+  },
+  {
+    "id": "123",
+    "character": "开",
+    "pinyin": "kāi",
+    "vietnamese": "mở",
+    "example": "开门 (kāi mén) - mở cửa"
+  },
+  {
+    "id": "124",
+    "character": "关",
+    "pinyin": "guān",
+    "vietnamese": "đóng",
+    "example": "关门 (guān mén) - đóng cửa"
+  },
+  {
+    "id": "125",
+    "character": "打开",
+    "pinyin": "dǎ kāi",
+    "vietnamese": "mở ra",
+    "example": "打开书 (dǎ kāi shū) - mở sách"
+  },
+  {
+    "id": "126",
+    "character": "打电话",
+    "pinyin": "dǎ diàn huà",
+    "vietnamese": "gọi điện",
+    "example": "给我打电话 (gěi wǒ dǎ diàn huà) - gọi điện cho tôi"
+  },
+  {
+    "id": "127",
+    "character": "发短信",
+    "pinyin": "fā duǎn xìn",
+    "vietnamese": "nhắn tin",
+    "example": "发短信给你 (fā duǎn xìn gěi nǐ) - nhắn tin cho bạn"
+  },
+  {
+    "id": "128",
+    "character": "上网",
+    "pinyin": "shàng wǎng",
+    "vietnamese": "lên mạng",
+    "example": "我在上网 (wǒ zài shàng wǎng) - tôi đang lên mạng"
+  },
+  {
+    "id": "129",
+    "character": "玩",
+    "pinyin": "wán",
+    "vietnamese": "chơi",
+    "example": "玩游戏 (wán yóu xì) - chơi game"
+  },
+  {
+    "id": "130",
+    "character": "运动",
+    "pinyin": "yùn dòng",
+    "vietnamese": "vận động",
+    "example": "我喜欢运动 (wǒ xǐ huan yùn dòng) - tôi thích vận động"
+  },
+  {
+    "id": "131",
+    "character": "跳舞",
+    "pinyin": "tiào wǔ",
+    "vietnamese": "nhảy múa",
+    "example": "跳舞很好玩 (tiào wǔ hěn hǎo wán) - nhảy múa rất vui"
+  },
+  {
+    "id": "132",
+    "character": "唱歌",
+    "pinyin": "chàng gē",
+    "vietnamese": "hát",
+    "example": "我喜欢唱歌 (wǒ xǐ huan chàng gē) - tôi thích hát"
+  },
+  {
+    "id": "133",
+    "character": "画画",
+    "pinyin": "huà huà",
+    "vietnamese": "vẽ",
+    "example": "画画很有趣 (huà huà hěn yǒu qù) - vẽ rất thú vị"
+  },
+  {
+    "id": "134",
+    "character": "拍照",
+    "pinyin": "pāi zhào",
+    "vietnamese": "chụp ảnh",
+    "example": "我要拍照 (wǒ yào pāi zhào) - tôi muốn chụp ảnh"
+  },
+  {
+    "id": "135",
+    "character": "照相",
+    "pinyin": "zhào xiàng",
+    "vietnamese": "chụp hình",
+    "example": "一起照相吧 (yì qǐ zhào xiàng ba) - chụp hình cùng nhau đi"
+  },
+  {
+    "id": "136",
+    "character": "旅游",
+    "pinyin": "lǚ yóu",
+    "vietnamese": "du lịch",
+    "example": "去旅游 (qù lǚ yóu) - đi du lịch"
+  },
+  {
+    "id": "137",
+    "character": "购物",
+    "pinyin": "gòu wù",
+    "vietnamese": "mua sắm",
+    "example": "去购物 (qù gòu wù) - đi mua sắm"
+  },
+  {
+    "id": "138",
+    "character": "做饭",
+    "pinyin": "zuò fàn",
+    "vietnamese": "nấu ăn",
+    "example": "我在做饭 (wǒ zài zuò fàn) - tôi đang nấu ăn"
+  },
+  {
+    "id": "139",
+    "character": "洗澡",
+    "pinyin": "xǐ zǎo",
+    "vietnamese": "tắm",
+    "example": "我要洗澡 (wǒ yào xǐ zǎo) - tôi muốn tắm"
+  },
+  {
+    "id": "140",
+    "character": "洗衣服",
+    "pinyin": "xǐ yī fu",
+    "vietnamese": "giặt quần áo",
+    "example": "洗衣服了 (xǐ yī fu le) - giặt quần áo rồi"
+  },
+  {
+    "id": "141",
+    "character": "打扫",
+    "pinyin": "dǎ sǎo",
+    "vietnamese": "dọn dẹp",
+    "example": "打扫房间 (dǎ sǎo fáng jiān) - dọn phòng"
+  },
+  {
+    "id": "142",
+    "character": "高",
+    "pinyin": "gāo",
+    "vietnamese": "cao",
+    "example": "很高 (hěn gāo) - rất cao"
+  },
+  {
+    "id": "143",
+    "character": "矮",
+    "pinyin": "ǎi",
+    "vietnamese": "thấp, lùn",
+    "example": "他很矮 (tā hěn ǎi) - anh ấy thấp"
+  },
+  {
+    "id": "144",
+    "character": "胖",
+    "pinyin": "pàng",
+    "vietnamese": "béo, mập",
+    "example": "有点胖 (yǒu diǎn pàng) - hơi béo"
+  },
+  {
+    "id": "145",
+    "character": "瘦",
+    "pinyin": "shòu",
+    "vietnamese": "gầy",
+    "example": "太瘦了 (tài shòu le) - gầy quá"
+  },
+  {
+    "id": "146",
+    "character": "强",
+    "pinyin": "qiáng",
+    "vietnamese": "mạnh",
+    "example": "很强 (hěn qiáng) - rất mạnh"
+  },
+  {
+    "id": "147",
+    "character": "弱",
+    "pinyin": "ruò",
+    "vietnamese": "yếu",
+    "example": "身体很弱 (shēn tǐ hěn ruò) - cơ thể yếu"
+  },
+  {
+    "id": "148",
+    "character": "累",
+    "pinyin": "lèi",
+    "vietnamese": "mệt",
+    "example": "我很累 (wǒ hěn lèi) - tôi mệt quá"
+  },
+  {
+    "id": "149",
+    "character": "困",
+    "pinyin": "kùn",
+    "vietnamese": "buồn ngủ",
+    "example": "我很困 (wǒ hěn kùn) - tôi buồn ngủ quá"
+  },
+  {
+    "id": "150",
+    "character": "饿",
+    "pinyin": "è",
+    "vietnamese": "đói",
+    "example": "我饿了 (wǒ è le) - tôi đói rồi"
+  },
+  {
+    "id": "151",
+    "character": "渴",
+    "pinyin": "kě",
+    "vietnamese": "khát",
+    "example": "我渴了 (wǒ kě le) - tôi khát rồi"
+  },
+  {
+    "id": "152",
+    "character": "病",
+    "pinyin": "bìng",
+    "vietnamese": "bệnh, ốm",
+    "example": "生病 (shēng bìng) - bị bệnh"
+  },
+  {
+    "id": "153",
+    "character": "药",
+    "pinyin": "yào",
+    "vietnamese": "thuốc",
+    "example": "吃药 (chī yào) - uống thuốc"
+  },
+  {
+    "id": "154",
+    "character": "医",
+    "pinyin": "yī",
+    "vietnamese": "y tế, bác sĩ",
+    "example": "医生 (yī shēng) - bác sĩ"
+  },
+  {
+    "id": "155",
+    "character": "院",
+    "pinyin": "yuàn",
+    "vietnamese": "viện, sân",
+    "example": "医院 (yī yuàn) - bệnh viện"
+  },
+  {
+    "id": "156",
+    "character": "店",
+    "pinyin": "diàn",
+    "vietnamese": "cửa hàng",
+    "example": "商店 (shāng diàn) - cửa hàng"
+  },
+  {
+    "id": "157",
+    "character": "市",
+    "pinyin": "shì",
+    "vietnamese": "thành phố, chợ",
+    "example": "城市 (chéng shì) - thành phố"
+  },
+  {
+    "id": "158",
+    "character": "城",
+    "pinyin": "chéng",
+    "vietnamese": "thành",
+    "example": "长城 (cháng chéng) - Vạn Lý Trường Thành"
+  },
+  {
+    "id": "159",
+    "character": "村",
+    "pinyin": "cūn",
+    "vietnamese": "làng, thôn",
+    "example": "农村 (nóng cūn) - nông thôn"
+  },
+  {
+    "id": "160",
+    "character": "农",
+    "pinyin": "nóng",
+    "vietnamese": "nông nghiệp",
+    "example": "农民 (nóng mín) - nông dân"
+  },
+  {
+    "id": "161",
+    "character": "民",
+    "pinyin": "mín",
+    "vietnamese": "dân",
+    "example": "人民 (rén mín) - nhân dân"
+  },
+  {
+    "id": "162",
+    "character": "国",
+    "pinyin": "guó",
+    "vietnamese": "nước, quốc gia",
+    "example": "中国 (zhōng guó) - Trung Quốc"
+  },
+  {
+    "id": "163",
+    "character": "越",
+    "pinyin": "yuè",
+    "vietnamese": "Việt, vượt qua",
+    "example": "越南 (yuè nán) - Việt Nam"
+  },
+  {
+    "id": "164",
+    "character": "南",
+    "pinyin": "nán",
+    "vietnamese": "nam, phía nam",
+    "example": "南方 (nán fāng) - phương nam"
+  },
+  {
+    "id": "165",
+    "character": "北",
+    "pinyin": "běi",
+    "vietnamese": "bắc, phía bắc",
+    "example": "北京 (běi jīng) - Bắc Kinh"
+  },
+  {
+    "id": "166",
+    "character": "东",
+    "pinyin": "dōng",
+    "vietnamese": "đông, phía đông",
+    "example": "东方 (dōng fāng) - phương đông"
+  },
+  {
+    "id": "167",
+    "character": "西",
+    "pinyin": "xī",
+    "vietnamese": "tây, phía tây",
+    "example": "西方 (xī fāng) - phương tây"
+  },
+  {
+    "id": "168",
+    "character": "方",
+    "pinyin": "fāng",
+    "vietnamese": "phương, hướng",
+    "example": "地方 (dì fāng) - địa phương"
+  },
+  {
+    "id": "169",
+    "character": "地",
+    "pinyin": "dì",
+    "vietnamese": "đất, địa",
+    "example": "土地 (tǔ dì) - đất đai"
+  },
+  {
+    "id": "170",
+    "character": "土",
+    "pinyin": "tǔ",
+    "vietnamese": "đất, thổ",
+    "example": "土豆 (tǔ dòu) - khoai tây"
+  },
+  {
+    "id": "171",
+    "character": "石",
+    "pinyin": "shí",
+    "vietnamese": "đá",
+    "example": "石头 (shí tou) - hòn đá"
+  },
+  {
+    "id": "172",
+    "character": "金",
+    "pinyin": "jīn",
+    "vietnamese": "vàng, kim loại",
+    "example": "金钱 (jīn qián) - tiền bạc"
+  },
+  {
+    "id": "173",
+    "character": "银",
+    "pinyin": "yín",
+    "vietnamese": "bạc",
+    "example": "银行 (yín háng) - ngân hàng"
+  },
+  {
+    "id": "174",
+    "character": "钱",
+    "pinyin": "qián",
+    "vietnamese": "tiền",
+    "example": "有钱 (yǒu qián) - có tiền"
+  },
+  {
+    "id": "175",
+    "character": "买",
+    "pinyin": "mǎi",
+    "vietnamese": "mua",
+    "example": "买东西 (mǎi dōng xi) - mua đồ"
+  },
+  {
+    "id": "176",
+    "character": "卖",
+    "pinyin": "mài",
+    "vietnamese": "bán",
+    "example": "卖菜 (mài cài) - bán rau"
+  },
+  {
+    "id": "177",
+    "character": "贵",
+    "pinyin": "guì",
+    "vietnamese": "đắt, quý",
+    "example": "太贵了 (tài guì le) - đắt quá"
+  },
+  {
+    "id": "178",
+    "character": "便",
+    "pinyin": "pián/biàn",
+    "vietnamese": "rẻ, tiện lợi",
+    "example": "便宜 (pián yi) - rẻ"
+  },
+  {
+    "id": "179",
+    "character": "宜",
+    "pinyin": "yí",
+    "vietnamese": "thích hợp",
+    "example": "便宜 (pián yi) - rẻ"
+  },
+  {
+    "id": "180",
+    "character": "穿",
+    "pinyin": "chuān",
+    "vietnamese": "mặc",
+    "example": "穿衣服 (chuān yī fu) - mặc quần áo"
+  },
+  {
+    "id": "181",
+    "character": "衣",
+    "pinyin": "yī",
+    "vietnamese": "áo, quần áo",
+    "example": "衣服 (yī fu) - quần áo"
+  },
+  {
+    "id": "182",
+    "character": "服",
+    "pinyin": "fú",
+    "vietnamese": "quần áo, phục vụ",
+    "example": "服务 (fú wù) - phục vụ"
+  },
+  {
+    "id": "183",
+    "character": "鞋",
+    "pinyin": "xié",
+    "vietnamese": "giày, dép",
+    "example": "穿鞋 (chuān xié) - đi giày"
+  },
+  {
+    "id": "184",
+    "character": "帽",
+    "pinyin": "mào",
+    "vietnamese": "mũ, nón",
+    "example": "帽子 (mào zi) - cái mũ"
+  },
+  {
+    "id": "185",
+    "character": "色",
+    "pinyin": "sè",
+    "vietnamese": "màu sắc",
+    "example": "颜色 (yán sè) - màu sắc"
+  },
+  {
+    "id": "186",
+    "character": "红",
+    "pinyin": "hóng",
+    "vietnamese": "đỏ",
+    "example": "红色 (hóng sè) - màu đỏ"
+  },
+  {
+    "id": "187",
+    "character": "黄",
+    "pinyin": "huáng",
+    "vietnamese": "vàng",
+    "example": "黄色 (huáng sè) - màu vàng"
+  },
+  {
+    "id": "188",
+    "character": "蓝",
+    "pinyin": "lán",
+    "vietnamese": "xanh dương",
+    "example": "蓝色 (lán sè) - màu xanh dương"
+  },
+  {
+    "id": "189",
+    "character": "绿",
+    "pinyin": "lǜ",
+    "vietnamese": "xanh lá",
+    "example": "绿色 (lǜ sè) - màu xanh lá"
+  },
+  {
+    "id": "190",
+    "character": "白",
+    "pinyin": "bái",
+    "vietnamese": "trắng",
+    "example": "白色 (bái sè) - màu trắng"
+  },
+  {
+    "id": "191",
+    "character": "黑",
+    "pinyin": "hēi",
+    "vietnamese": "đen",
+    "example": "黑色 (hēi sè) - màu đen"
+  },
+  {
+    "id": "192",
+    "character": "灰",
+    "pinyin": "huī",
+    "vietnamese": "xám, tro",
+    "example": "灰色 (huī sè) - màu xám"
+  },
+  {
+    "id": "193",
+    "character": "粉",
+    "pinyin": "fěn",
+    "vietnamese": "hồng, bột",
+    "example": "粉色 (fěn sè) - màu hồng"
+  },
+  {
+    "id": "194",
+    "character": "紫",
+    "pinyin": "zǐ",
+    "vietnamese": "tím",
+    "example": "紫色 (zǐ sè) - màu tím"
+  },
+  {
+    "id": "195",
+    "character": "橙",
+    "pinyin": "chéng",
+    "vietnamese": "cam",
+    "example": "橙色 (chéng sè) - màu cam"
+  },
+  {
+    "id": "196",
+    "character": "棕",
+    "pinyin": "zōng",
+    "vietnamese": "nâu",
+    "example": "棕色 (zōng sè) - màu nâu"
+  },
+  {
+    "id": "197",
+    "character": "味",
+    "pinyin": "wèi",
+    "vietnamese": "vị, mùi",
+    "example": "味道 (wèi dào) - mùi vị"
+  },
+  {
+    "id": "198",
+    "character": "甜",
+    "pinyin": "tián",
+    "vietnamese": "ngọt",
+    "example": "很甜 (hěn tián) - rất ngọt"
+  },
+  {
+    "id": "199",
+    "character": "酸",
+    "pinyin": "suān",
+    "vietnamese": "chua",
+    "example": "很酸 (hěn suān) - rất chua"
+  },
+  {
+    "id": "200",
+    "character": "辣",
+    "pinyin": "là",
+    "vietnamese": "cay",
+    "example": "太辣了 (tài là le) - cay quá"
+  },
+  {
+    "id": "201",
+    "character": "咸",
+    "pinyin": "xián",
+    "vietnamese": "mặn",
+    "example": "很咸 (hěn xián) - rất mặn"
+  },
+  {
+    "id": "202",
+    "character": "苦",
+    "pinyin": "kǔ",
+    "vietnamese": "đắng, khổ",
+    "example": "很苦 (hěn kǔ) - rất đắng"
+  },
+  {
+    "id": "203",
+    "character": "香",
+    "pinyin": "xiāng",
+    "vietnamese": "thơm",
+    "example": "很香 (hěn xiāng) - rất thơm"
+  },
+  {
+    "id": "204",
+    "character": "臭",
+    "pinyin": "chòu",
+    "vietnamese": "hôi, thối",
+    "example": "很臭 (hěn chòu) - rất hôi"
+  },
+  {
+    "id": "205",
+    "character": "猫",
+    "pinyin": "māo",
+    "vietnamese": "mèo",
+    "example": "小猫 (xiǎo māo) - con mèo nhỏ"
+  },
+  {
+    "id": "206",
+    "character": "狗",
+    "pinyin": "gǒu",
+    "vietnamese": "chó",
+    "example": "小狗 (xiǎo gǒu) - con chó nhỏ"
+  },
+  {
+    "id": "207",
+    "character": "鸟",
+    "pinyin": "niǎo",
+    "vietnamese": "chim",
+    "example": "小鸟 (xiǎo niǎo) - con chim nhỏ"
+  },
+  {
+    "id": "208",
+    "character": "鱼",
+    "pinyin": "yú",
+    "vietnamese": "cá",
+    "example": "金鱼 (jīn yú) - cá vàng"
+  },
+  {
+    "id": "209",
+    "character": "虫",
+    "pinyin": "chóng",
+    "vietnamese": "côn trùng",
+    "example": "虫子 (chóng zi) - con sâu"
+  },
+  {
+    "id": "210",
+    "character": "马",
+    "pinyin": "mǎ",
+    "vietnamese": "ngựa",
+    "example": "骑马 (qí mǎ) - cưỡi ngựa"
+  },
+  {
+    "id": "211",
+    "character": "牛",
+    "pinyin": "niú",
+    "vietnamese": "bò, trâu",
+    "example": "牛奶 (niú nǎi) - sữa bò"
+  },
+  {
+    "id": "212",
+    "character": "羊",
+    "pinyin": "yáng",
+    "vietnamese": "cừu, dê",
+    "example": "山羊 (shān yáng) - con dê"
+  },
+  {
+    "id": "213",
+    "character": "猪",
+    "pinyin": "zhū",
+    "vietnamese": "lợn, heo",
+    "example": "猪肉 (zhū ròu) - thịt lợn"
+  },
+  {
+    "id": "214",
+    "character": "鸡",
+    "pinyin": "jī",
+    "vietnamese": "gà",
+    "example": "鸡蛋 (jī dàn) - trứng gà"
+  },
+  {
+    "id": "215",
+    "character": "鸭",
+    "pinyin": "yā",
+    "vietnamese": "vịt",
+    "example": "鸭子 (yā zi) - con vịt"
+  },
+  {
+    "id": "216",
+    "character": "蛇",
+    "pinyin": "shé",
+    "vietnamese": "rắn",
+    "example": "大蛇 (dà shé) - con rắn lớn"
+  },
+  {
+    "id": "217",
+    "character": "龙",
+    "pinyin": "lóng",
+    "vietnamese": "rồng",
+    "example": "中国龙 (zhōng guó lóng) - rồng Trung Quốc"
+  },
+  {
+    "id": "218",
+    "character": "虎",
+    "pinyin": "hǔ",
+    "vietnamese": "hổ",
+    "example": "老虎 (lǎo hǔ) - con hổ"
+  },
+  {
+    "id": "219",
+    "character": "兔",
+    "pinyin": "tù",
+    "vietnamese": "thỏ",
+    "example": "小兔子 (xiǎo tù zi) - con thỏ nhỏ"
+  },
+  {
+    "id": "220",
+    "character": "猴",
+    "pinyin": "hóu",
+    "vietnamese": "khỉ",
+    "example": "猴子 (hóu zi) - con khỉ"
+  },
+  {
+    "id": "221",
+    "character": "象",
+    "pinyin": "xiàng",
+    "vietnamese": "voi, tượng",
+    "example": "大象 (dà xiàng) - con voi"
+  },
+  {
+    "id": "222",
+    "character": "熊",
+    "pinyin": "xióng",
+    "vietnamese": "gấu",
+    "example": "熊猫 (xióng māo) - gấu trúc"
+  },
+  {
+    "id": "223",
+    "character": "春",
+    "pinyin": "chūn",
+    "vietnamese": "mùa xuân",
+    "example": "春天 (chūn tiān) - mùa xuân"
+  },
+  {
+    "id": "224",
+    "character": "夏",
+    "pinyin": "xià",
+    "vietnamese": "mùa hè",
+    "example": "夏天 (xià tiān) - mùa hè"
+  },
+  {
+    "id": "225",
+    "character": "秋",
+    "pinyin": "qiū",
+    "vietnamese": "mùa thu",
+    "example": "秋天 (qiū tiān) - mùa thu"
+  },
+  {
+    "id": "226",
+    "character": "冬",
+    "pinyin": "dōng",
+    "vietnamese": "mùa đông",
+    "example": "冬天 (dōng tiān) - mùa đông"
+  },
+  {
+    "id": "227",
+    "character": "节",
+    "pinyin": "jié",
+    "vietnamese": "tiết, lễ",
+    "example": "春节 (chūn jié) - Tết Nguyên Đán"
+  },
+  {
+    "id": "228",
+    "character": "礼",
+    "pinyin": "lǐ",
+    "vietnamese": "lễ, quà",
+    "example": "礼物 (lǐ wù) - quà tặng"
+  },
+  {
+    "id": "229",
+    "character": "物",
+    "pinyin": "wù",
+    "vietnamese": "vật, đồ vật",
+    "example": "动物 (dòng wù) - động vật"
+  },
+  {
+    "id": "230",
+    "character": "动",
+    "pinyin": "dòng",
+    "vietnamese": "động, di chuyển",
+    "example": "运动 (yùn dòng) - vận động"
+  },
+  {
+    "id": "231",
+    "character": "植",
+    "pinyin": "zhí",
+    "vietnamese": "trồng, thực vật",
+    "example": "植物 (zhí wù) - thực vật"
+  },
+  {
+    "id": "232",
+    "character": "草",
+    "pinyin": "cǎo",
+    "vietnamese": "cỏ",
+    "example": "小草 (xiǎo cǎo) - cỏ nhỏ"
+  },
+  {
+    "id": "233",
+    "character": "林",
+    "pinyin": "lín",
+    "vietnamese": "rừng",
+    "example": "森林 (sēn lín) - rừng rậm"
+  },
+  {
+    "id": "234",
+    "character": "森",
+    "pinyin": "sēn",
+    "vietnamese": "rừng rậm",
+    "example": "森林 (sēn lín) - rừng"
+  },
+  {
+    "id": "235",
+    "character": "竹",
+    "pinyin": "zhú",
+    "vietnamese": "tre, trúc",
+    "example": "竹子 (zhú zi) - cây tre"
+  },
+  {
+    "id": "236",
+    "character": "米",
+    "pinyin": "mǐ",
+    "vietnamese": "gạo, mét",
+    "example": "大米 (dà mǐ) - gạo"
+  },
+  {
+    "id": "237",
+    "character": "面",
+    "pinyin": "miàn",
+    "vietnamese": "mặt, mì",
+    "example": "面条 (miàn tiáo) - mì sợi"
+  },
+  {
+    "id": "238",
+    "character": "饭",
+    "pinyin": "fàn",
+    "vietnamese": "cơm",
+    "example": "吃饭 (chī fàn) - ăn cơm"
+  },
+  {
+    "id": "239",
+    "character": "菜",
+    "pinyin": "cài",
+    "vietnamese": "rau, món ăn",
+    "example": "青菜 (qīng cài) - rau xanh"
+  },
+  {
+    "id": "240",
+    "character": "肉",
+    "pinyin": "ròu",
+    "vietnamese": "thịt",
+    "example": "牛肉 (niú ròu) - thịt bò"
+  },
+  {
+    "id": "241",
+    "character": "蛋",
+    "pinyin": "dàn",
+    "vietnamese": "trứng",
+    "example": "鸡蛋 (jī dàn) - trứng gà"
+  },
+  {
+    "id": "242",
+    "character": "汤",
+    "pinyin": "tāng",
+    "vietnamese": "canh, súp",
+    "example": "喝汤 (hē tāng) - ăn canh"
+  },
+  {
+    "id": "243",
+    "character": "糖",
+    "pinyin": "táng",
+    "vietnamese": "đường, kẹo",
+    "example": "糖果 (táng guǒ) - kẹo"
+  },
+  {
+    "id": "244",
+    "character": "盐",
+    "pinyin": "yán",
+    "vietnamese": "muối",
+    "example": "放盐 (fàng yán) - cho muối"
+  },
+  {
+    "id": "245",
+    "character": "油",
+    "pinyin": "yóu",
+    "vietnamese": "dầu",
+    "example": "食用油 (shí yòng yóu) - dầu ăn"
+  },
+  {
+    "id": "246",
+    "character": "酒",
+    "pinyin": "jiǔ",
+    "vietnamese": "rượu",
+    "example": "喝酒 (hē jiǔ) - uống rượu"
+  },
+  {
+    "id": "247",
+    "character": "茶",
+    "pinyin": "chá",
+    "vietnamese": "trà",
+    "example": "喝茶 (hē chá) - uống trà"
+  },
+  {
+    "id": "248",
+    "character": "奶",
+    "pinyin": "nǎi",
+    "vietnamese": "sữa",
+    "example": "牛奶 (niú nǎi) - sữa bò"
+  },
+  {
+    "id": "249",
+    "character": "豆",
+    "pinyin": "dòu",
+    "vietnamese": "đậu",
+    "example": "豆腐 (dòu fu) - đậu phụ"
+  },
+  {
+    "id": "250",
+    "character": "瓜",
+    "pinyin": "guā",
+    "vietnamese": "dưa",
+    "example": "西瓜 (xī guā) - dưa hấu"
+  },
+  {
+    "id": "251",
+    "character": "果",
+    "pinyin": "guǒ",
+    "vietnamese": "quả, trái cây",
+    "example": "水果 (shuǐ guǒ) - trái cây"
+  },
+  {
+    "id": "252",
+    "character": "苹",
+    "pinyin": "píng",
+    "vietnamese": "táo",
+    "example": "苹果 (píng guǒ) - quả táo"
+  },
+  {
+    "id": "253",
+    "character": "葡",
+    "pinyin": "pú",
+    "vietnamese": "nho",
+    "example": "葡萄 (pú táo) - nho"
+  },
+  {
+    "id": "254",
+    "character": "萄",
+    "pinyin": "táo",
+    "vietnamese": "nho",
+    "example": "葡萄 (pú táo) - nho"
+  },
+  {
+    "id": "255",
+    "character": "桃",
+    "pinyin": "táo",
+    "vietnamese": "đào",
+    "example": "桃子 (táo zi) - quả đào"
+  },
+  {
+    "id": "256",
+    "character": "梨",
+    "pinyin": "lí",
+    "vietnamese": "lê",
+    "example": "梨子 (lí zi) - quả lê"
+  },
+  {
+    "id": "257",
+    "character": "香蕉",
+    "pinyin": "xiāng jiāo",
+    "vietnamese": "chuối",
+    "example": "吃香蕉 (chī xiāng jiāo) - ăn chuối"
+  },
+  {
+    "id": "258",
+    "character": "桌",
+    "pinyin": "zhuō",
+    "vietnamese": "bàn",
+    "example": "桌子 (zhuō zi) - cái bàn"
+  },
+  {
+    "id": "259",
+    "character": "椅",
+    "pinyin": "yǐ",
+    "vietnamese": "ghế",
+    "example": "椅子 (yǐ zi) - cái ghế"
+  },
+  {
+    "id": "260",
+    "character": "床",
+    "pinyin": "chuáng",
+    "vietnamese": "giường",
+    "example": "床上 (chuáng shàng) - trên giường"
+  },
+  {
+    "id": "261",
+    "character": "灯",
+    "pinyin": "dēng",
+    "vietnamese": "đèn",
+    "example": "电灯 (diàn dēng) - đèn điện"
+  },
+  {
+    "id": "262",
+    "character": "窗",
+    "pinyin": "chuāng",
+    "vietnamese": "cửa sổ",
+    "example": "窗户 (chuāng hu) - cửa sổ"
+  },
+  {
+    "id": "263",
+    "character": "门",
+    "pinyin": "mén",
+    "vietnamese": "cửa, môn",
+    "example": "大门 (dà mén) - cổng lớn"
+  },
+  {
+    "id": "264",
+    "character": "房",
+    "pinyin": "fáng",
+    "vietnamese": "phòng, nhà",
+    "example": "房间 (fáng jiān) - phòng"
+  },
+  {
+    "id": "265",
+    "character": "间",
+    "pinyin": "jiān",
+    "vietnamese": "gian, khoảng",
+    "example": "房间 (fáng jiān) - phòng"
+  },
+  {
+    "id": "266",
+    "character": "厅",
+    "pinyin": "tīng",
+    "vietnamese": "phòng khách, sảnh",
+    "example": "客厅 (kè tīng) - phòng khách"
+  },
+  {
+    "id": "267",
+    "character": "厨",
+    "pinyin": "chú",
+    "vietnamese": "bếp",
+    "example": "厨房 (chú fáng) - nhà bếp"
+  },
+  {
+    "id": "268",
+    "character": "卫",
+    "pinyin": "wèi",
+    "vietnamese": "vệ",
+    "example": "卫生间 (wèi shēng jiān) - nhà vệ sinh"
+  },
+  {
+    "id": "269",
+    "character": "生",
+    "pinyin": "shēng",
+    "vietnamese": "sinh, sống",
+    "example": "学生 (xué shēng) - học sinh"
+  },
+  {
+    "id": "270",
+    "character": "活",
+    "pinyin": "huó",
+    "vietnamese": "sống, hoạt động",
+    "example": "生活 (shēng huó) - cuộc sống"
+  },
+  {
+    "id": "271",
+    "character": "死",
+    "pinyin": "sǐ",
+    "vietnamese": "chết",
+    "example": "死亡 (sǐ wáng) - tử vong"
+  },
+  {
+    "id": "272",
+    "character": "笑",
+    "pinyin": "xiào",
+    "vietnamese": "cười",
+    "example": "微笑 (wēi xiào) - mỉm cười"
+  },
+  {
+    "id": "273",
+    "character": "哭",
+    "pinyin": "kū",
+    "vietnamese": "khóc",
+    "example": "哭泣 (kū qì) - khóc"
+  },
+  {
+    "id": "274",
+    "character": "怕",
+    "pinyin": "pà",
+    "vietnamese": "sợ",
+    "example": "害怕 (hài pà) - sợ hãi"
+  },
+  {
+    "id": "275",
+    "character": "急",
+    "pinyin": "jí",
+    "vietnamese": "gấp, vội",
+    "example": "着急 (zháo jí) - lo lắng"
+  },
+  {
+    "id": "276",
+    "character": "忙",
+    "pinyin": "máng",
+    "vietnamese": "bận",
+    "example": "很忙 (hěn máng) - rất bận"
+  },
+  {
+    "id": "277",
+    "character": "闲",
+    "pinyin": "xián",
+    "vietnamese": "rảnh",
+    "example": "有空闲 (yǒu kòng xián) - có rảnh"
+  },
+  {
+    "id": "278",
+    "character": "累",
+    "pinyin": "lèi",
+    "vietnamese": "mệt",
+    "example": "很累 (hěn lèi) - rất mệt"
+  },
+  {
+    "id": "279",
+    "character": "懒",
+    "pinyin": "lǎn",
+    "vietnamese": "lười",
+    "example": "懒惰 (lǎn duò) - lười biếng"
+  },
+  {
+    "id": "280",
+    "character": "勤",
+    "pinyin": "qín",
+    "vietnamese": "chăm chỉ",
+    "example": "勤劳 (qín láo) - chăm chỉ"
+  },
+  {
+    "id": "281",
+    "character": "快",
+    "pinyin": "kuài",
+    "vietnamese": "nhanh, vui",
+    "example": "快乐 (kuài lè) - vui vẻ"
+  },
+  {
+    "id": "282",
+    "character": "慢",
+    "pinyin": "màn",
+    "vietnamese": "chậm",
+    "example": "慢慢 (màn màn) - từ từ"
+  },
+  {
+    "id": "283",
+    "character": "早",
+    "pinyin": "zǎo",
+    "vietnamese": "sớm, buổi sáng",
+    "example": "早上 (zǎo shang) - buổi sáng"
+  },
+  {
+    "id": "284",
+    "character": "晚",
+    "pinyin": "wǎn",
+    "vietnamese": "muộn, tối",
+    "example": "晚上 (wǎn shang) - buổi tối"
+  },
+  {
+    "id": "285",
+    "character": "午",
+    "pinyin": "wǔ",
+    "vietnamese": "trưa",
+    "example": "中午 (zhōng wǔ) - buổi trưa"
+  },
+  {
+    "id": "286",
+    "character": "点",
+    "pinyin": "diǎn",
+    "vietnamese": "điểm, giờ",
+    "example": "几点 (jǐ diǎn) - mấy giờ"
+  },
+  {
+    "id": "287",
+    "character": "分",
+    "pinyin": "fēn",
+    "vietnamese": "phút, chia",
+    "example": "十分 (shí fēn) - mười phút"
+  },
+  {
+    "id": "288",
+    "character": "秒",
+    "pinyin": "miǎo",
+    "vietnamese": "giây",
+    "example": "几秒 (jǐ miǎo) - mấy giây"
+  },
+  {
+    "id": "289",
+    "character": "刻",
+    "pinyin": "kè",
+    "vietnamese": "khắc, 15 phút",
+    "example": "一刻 (yī kè) - 15 phút"
+  },
+  {
+    "id": "290",
+    "character": "半",
+    "pinyin": "bàn",
+    "vietnamese": "nửa",
+    "example": "半小时 (bàn xiǎo shí) - nửa tiếng"
+  },
+  {
+    "id": "291",
+    "character": "整",
+    "pinyin": "zhěng",
+    "vietnamese": "tròn, đúng",
+    "example": "整点 (zhěng diǎn) - đúng giờ"
+  },
+  {
+    "id": "292",
+    "character": "久",
+    "pinyin": "jiǔ",
+    "vietnamese": "lâu",
+    "example": "好久 (hǎo jiǔ) - rất lâu"
+  },
+  {
+    "id": "293",
+    "character": "常",
+    "pinyin": "cháng",
+    "vietnamese": "thường",
+    "example": "经常 (jīng cháng) - thường xuyên"
+  },
+  {
+    "id": "294",
+    "character": "每",
+    "pinyin": "měi",
+    "vietnamese": "mỗi",
+    "example": "每天 (měi tiān) - mỗi ngày"
+  },
+  {
+    "id": "295",
+    "character": "次",
+    "pinyin": "cì",
+    "vietnamese": "lần",
+    "example": "一次 (yī cì) - một lần"
+  },
+  {
+    "id": "296",
+    "character": "第",
+    "pinyin": "dì",
+    "vietnamese": "thứ (số thứ tự)",
+    "example": "第一 (dì yī) - thứ nhất"
+  },
+  {
+    "id": "297",
+    "character": "已",
+    "pinyin": "yǐ",
+    "vietnamese": "đã",
+    "example": "已经 (yǐ jīng) - đã rồi"
+  },
+  {
+    "id": "298",
+    "character": "经",
+    "pinyin": "jīng",
+    "vietnamese": "kinh, đã",
+    "example": "经过 (jīng guò) - đi qua"
+  },
+  {
+    "id": "299",
+    "character": "正",
+    "pinyin": "zhèng",
+    "vietnamese": "đang, chính",
+    "example": "正在 (zhèng zài) - đang"
+  },
+  {
+    "id": "300",
+    "character": "将",
+    "pinyin": "jiāng",
+    "vietnamese": "sẽ, tướng",
+    "example": "将来 (jiāng lái) - tương lai"
+  },
+  {
+    "id": "301",
+    "character": "狼",
+    "pinyin": "láng",
+    "vietnamese": "sói",
+    "example": "狼群 (láng qún) - bầy sói"
+  },
+  {
+    "id": "302",
+    "character": "鹿",
+    "pinyin": "lù",
+    "vietnamese": "hươu, nai",
+    "example": "小鹿 (xiǎo lù) - con nai nhỏ"
+  },
+  {
+    "id": "303",
+    "character": "狐",
+    "pinyin": "hú",
+    "vietnamese": "cáo",
+    "example": "狐狸 (hú li) - con cáo"
+  },
+  {
+    "id": "304",
+    "character": "鹰",
+    "pinyin": "yīng",
+    "vietnamese": "đại bàng",
+    "example": "老鹰 (lǎo yīng) - đại bàng"
+  },
+  {
+    "id": "305",
+    "character": "鸽",
+    "pinyin": "gē",
+    "vietnamese": "bồ câu",
+    "example": "鸽子 (gē zi) - chim bồ câu"
+  },
+  {
+    "id": "306",
+    "character": "蝴",
+    "pinyin": "hú",
+    "vietnamese": "bướm",
+    "example": "蝴蝶 (hú dié) - bướm"
+  },
+  {
+    "id": "307",
+    "character": "蜜",
+    "pinyin": "mì",
+    "vietnamese": "mật ong",
+    "example": "蜜蜂 (mì fēng) - ong mật"
+  },
+  {
+    "id": "308",
+    "character": "蚂",
+    "pinyin": "mǎ",
+    "vietnamese": "kiến",
+    "example": "蚂蚁 (mǎ yǐ) - con kiến"
+  },
+  {
+    "id": "309",
+    "character": "蜘",
+    "pinyin": "zhī",
+    "vietnamese": "nhện",
+    "example": "蜘蛛 (zhī zhū) - con nhện"
+  },
+  {
+    "id": "310",
+    "character": "龟",
+    "pinyin": "guī",
+    "vietnamese": "rùa",
+    "example": "乌龟 (wū guī) - con rùa"
+  },
+  {
+    "id": "311",
+    "character": "蓝",
+    "pinyin": "lán",
+    "vietnamese": "xanh dương",
+    "example": "蓝色 (lán sè) - màu xanh dương"
+  },
+  {
+    "id": "312",
+    "character": "绿",
+    "pinyin": "lǜ",
+    "vietnamese": "xanh lá",
+    "example": "绿色 (lǜ sè) - màu xanh lá"
+  },
+  {
+    "id": "313",
+    "character": "金",
+    "pinyin": "jīn",
+    "vietnamese": "vàng kim",
+    "example": "金色 (jīn sè) - màu vàng kim"
+  },
+  {
+    "id": "314",
+    "character": "银",
+    "pinyin": "yín",
+    "vietnamese": "bạc",
+    "example": "银色 (yín sè) - màu bạc"
+  },
+  {
+    "id": "315",
+    "character": "米",
+    "pinyin": "mǐ",
+    "vietnamese": "gạo, mét",
+    "example": "大米 (dà mǐ) - gạo"
+  },
+  {
+    "id": "316",
+    "character": "粥",
+    "pinyin": "zhōu",
+    "vietnamese": "cháo",
+    "example": "白粥 (bái zhōu) - cháo trắng"
+  },
+  {
+    "id": "317",
+    "character": "饺",
+    "pinyin": "jiǎo",
+    "vietnamese": "sủi cảo",
+    "example": "饺子 (jiǎo zi) - sủi cảo"
+  },
+  {
+    "id": "318",
+    "character": "包",
+    "pinyin": "bāo",
+    "vietnamese": "bánh bao, túi",
+    "example": "包子 (bāo zi) - bánh bao"
+  },
+  {
+    "id": "319",
+    "character": "糖",
+    "pinyin": "táng",
+    "vietnamese": "đường, kẹo",
+    "example": "糖果 (táng guǒ) - kẹo"
+  },
+  {
+    "id": "320",
+    "character": "盐",
+    "pinyin": "yán",
+    "vietnamese": "muối",
+    "example": "食盐 (shí yán) - muối ăn"
+  },
+  {
+    "id": "321",
+    "character": "醋",
+    "pinyin": "cù",
+    "vietnamese": "giấm",
+    "example": "米醋 (mǐ cù) - giấm gạo"
+  },
+  {
+    "id": "322",
+    "character": "酱",
+    "pinyin": "jiàng",
+    "vietnamese": "tương",
+    "example": "酱油 (jiàng yóu) - nước tương"
+  },
+  {
+    "id": "323",
+    "character": "葱",
+    "pinyin": "cōng",
+    "vietnamese": "hành",
+    "example": "大葱 (dà cōng) - hành tây"
+  },
+  {
+    "id": "324",
+    "character": "姜",
+    "pinyin": "jiāng",
+    "vietnamese": "gừng",
+    "example": "生姜 (shēng jiāng) - gừng tươi"
+  },
+  {
+    "id": "325",
+    "character": "蒜",
+    "pinyin": "suàn",
+    "vietnamese": "tỏi",
+    "example": "大蒜 (dà suàn) - tỏi"
+  },
+  {
+    "id": "326",
+    "character": "辣",
+    "pinyin": "là",
+    "vietnamese": "cay",
+    "example": "辣椒 (là jiāo) - ớt"
+  },
+  {
+    "id": "327",
+    "character": "甜",
+    "pinyin": "tián",
+    "vietnamese": "ngọt",
+    "example": "甜食 (tián shí) - đồ ngọt"
+  },
+  {
+    "id": "328",
+    "character": "苦",
+    "pinyin": "kǔ",
+    "vietnamese": "đắng",
+    "example": "苦瓜 (kǔ guā) - mướp đắng"
+  },
+  {
+    "id": "329",
+    "character": "酸",
+    "pinyin": "suān",
+    "vietnamese": "chua",
+    "example": "酸奶 (suān nǎi) - sữa chua"
+  },
+  {
+    "id": "330",
+    "character": "咸",
+    "pinyin": "xián",
+    "vietnamese": "mặn",
+    "example": "咸鱼 (xián yú) - cá mặn"
+  },
+  {
+    "id": "331",
+    "character": "怒",
+    "pinyin": "nù",
+    "vietnamese": "giận, tức",
+    "example": "愤怒 (fèn nù) - tức giận"
+  },
+  {
+    "id": "332",
+    "character": "惊",
+    "pinyin": "jīng",
+    "vietnamese": "kinh ngạc",
+    "example": "惊讶 (jīng yà) - ngạc nhiên"
+  },
+  {
+    "id": "333",
+    "character": "羞",
+    "pinyin": "xiū",
+    "vietnamese": "xấu hổ",
+    "example": "害羞 (hài xiū) - ngại ngùng"
+  },
+  {
+    "id": "334",
+    "character": "烦",
+    "pinyin": "fán",
+    "vietnamese": "phiền",
+    "example": "烦恼 (fán nǎo) - phiền não"
+  },
+  {
+    "id": "335",
+    "character": "寂",
+    "pinyin": "jì",
+    "vietnamese": "cô đơn",
+    "example": "寂寞 (jì mò) - cô đơn"
+  },
+  {
+    "id": "336",
+    "character": "紧",
+    "pinyin": "jǐn",
+    "vietnamese": "căng thẳng",
+    "example": "紧张 (jǐn zhāng) - căng thẳng"
+  },
+  {
+    "id": "337",
+    "character": "轻",
+    "pinyin": "qīng",
+    "vietnamese": "nhẹ nhàng",
+    "example": "轻松 (qīng sōng) - thoải mái"
+  },
+  {
+    "id": "338",
+    "character": "满",
+    "pinyin": "mǎn",
+    "vietnamese": "mãn nguyện",
+    "example": "满足 (mǎn zú) - hài lòng"
+  },
+  {
+    "id": "339",
+    "character": "秒",
+    "pinyin": "miǎo",
+    "vietnamese": "giây",
+    "example": "一秒 (yī miǎo) - một giây"
+  },
+  {
+    "id": "340",
+    "character": "刻",
+    "pinyin": "kè",
+    "vietnamese": "khắc (15 phút)",
+    "example": "一刻钟 (yī kè zhōng) - 15 phút"
+  },
+  {
+    "id": "341",
+    "character": "春",
+    "pinyin": "chūn",
+    "vietnamese": "xuân",
+    "example": "春天 (chūn tiān) - mùa xuân"
+  },
+  {
+    "id": "342",
+    "character": "夏",
+    "pinyin": "xià",
+    "vietnamese": "hạ",
+    "example": "夏天 (xià tiān) - mùa hè"
+  },
+  {
+    "id": "343",
+    "character": "秋",
+    "pinyin": "qiū",
+    "vietnamese": "thu",
+    "example": "秋天 (qiū tiān) - mùa thu"
+  },
+  {
+    "id": "344",
+    "character": "冬",
+    "pinyin": "dōng",
+    "vietnamese": "đông",
+    "example": "冬天 (dōng tiān) - mùa đông"
+  },
+  {
+    "id": "345",
+    "character": "昨",
+    "pinyin": "zuó",
+    "vietnamese": "hôm qua",
+    "example": "昨天 (zuó tiān) - hôm qua"
+  },
+  {
+    "id": "346",
+    "character": "明",
+    "pinyin": "míng",
+    "vietnamese": "sáng, ngày mai",
+    "example": "明天 (míng tiān) - ngày mai"
+  },
+  {
+    "id": "347",
+    "character": "星",
+    "pinyin": "xīng",
+    "vietnamese": "sao, tuần",
+    "example": "星期 (xīng qī) - tuần"
+  },
+  {
+    "id": "348",
+    "character": "末",
+    "pinyin": "mò",
+    "vietnamese": "cuối",
+    "example": "周末 (zhōu mò) - cuối tuần"
+  },
+  {
+    "id": "349",
+    "character": "石",
+    "pinyin": "shí",
+    "vietnamese": "đá",
+    "example": "石头 (shí tou) - hòn đá"
+  },
+  {
+    "id": "350",
+    "character": "沙",
+    "pinyin": "shā",
+    "vietnamese": "cát",
+    "example": "沙滩 (shā tān) - bãi biển"
+  },
+  {
+    "id": "351",
+    "character": "湖",
+    "pinyin": "hú",
+    "vietnamese": "hồ",
+    "example": "湖水 (hú shuǐ) - nước hồ"
+  },
+  {
+    "id": "352",
+    "character": "岛",
+    "pinyin": "dǎo",
+    "vietnamese": "đảo",
+    "example": "小岛 (xiǎo dǎo) - hòn đảo nhỏ"
+  },
+  {
+    "id": "353",
+    "character": "草",
+    "pinyin": "cǎo",
+    "vietnamese": "cỏ",
+    "example": "草地 (cǎo dì) - bãi cỏ"
+  },
+  {
+    "id": "354",
+    "character": "竹",
+    "pinyin": "zhú",
+    "vietnamese": "tre",
+    "example": "竹子 (zhú zi) - cây tre"
+  },
+  {
+    "id": "355",
+    "character": "松",
+    "pinyin": "sōng",
+    "vietnamese": "thông",
+    "example": "松树 (sōng shù) - cây thông"
+  },
+  {
+    "id": "356",
+    "character": "叶",
+    "pinyin": "yè",
+    "vietnamese": "lá",
+    "example": "树叶 (shù yè) - lá cây"
+  },
+  {
+    "id": "357",
+    "character": "雪",
+    "pinyin": "xuě",
+    "vietnamese": "tuyết",
+    "example": "下雪 (xià xuě) - tuyết rơi"
+  },
+  {
+    "id": "358",
+    "character": "冰",
+    "pinyin": "bīng",
+    "vietnamese": "băng",
+    "example": "冰块 (bīng kuài) - cục đá"
+  },
+  {
+    "id": "359",
+    "character": "雷",
+    "pinyin": "léi",
+    "vietnamese": "sấm",
+    "example": "打雷 (dǎ léi) - sấm sét"
+  },
+  {
+    "id": "360",
+    "character": "电",
+    "pinyin": "diàn",
+    "vietnamese": "điện, chớp",
+    "example": "闪电 (shǎn diàn) - tia chớp"
+  },
+  {
+    "id": "361",
+    "character": "医",
+    "pinyin": "yī",
+    "vietnamese": "y, bác sĩ",
+    "example": "医院 (yī yuàn) - bệnh viện"
+  },
+  {
+    "id": "362",
+    "character": "校",
+    "pinyin": "xiào",
+    "vietnamese": "trường",
+    "example": "学校 (xué xiào) - trường học"
+  },
+  {
+    "id": "363",
+    "character": "店",
+    "pinyin": "diàn",
+    "vietnamese": "cửa hàng",
+    "example": "商店 (shāng diàn) - cửa hàng"
+  },
+  {
+    "id": "364",
+    "character": "馆",
+    "pinyin": "guǎn",
+    "vietnamese": "quán, nhà",
+    "example": "餐馆 (cān guǎn) - nhà hàng"
+  },
+  {
+    "id": "365",
+    "character": "站",
+    "pinyin": "zhàn",
+    "vietnamese": "trạm, đứng",
+    "example": "车站 (chē zhàn) - bến xe"
+  },
+  {
+    "id": "366",
+    "character": "场",
+    "pinyin": "chǎng",
+    "vietnamese": "sân, trường",
+    "example": "机场 (jī chǎng) - sân bay"
+  },
+  {
+    "id": "367",
+    "character": "园",
+    "pinyin": "yuán",
+    "vietnamese": "vườn",
+    "example": "公园 (gōng yuán) - công viên"
+  },
+  {
+    "id": "368",
+    "character": "厅",
+    "pinyin": "tīng",
+    "vietnamese": "sảnh, phòng",
+    "example": "客厅 (kè tīng) - phòng khách"
+  },
+  {
+    "id": "369",
+    "character": "厨",
+    "pinyin": "chú",
+    "vietnamese": "bếp",
+    "example": "厨房 (chú fáng) - nhà bếp"
+  },
+  {
+    "id": "370",
+    "character": "卫",
+    "pinyin": "wèi",
+    "vietnamese": "vệ",
+    "example": "卫生间 (wèi shēng jiān) - nhà vệ sinh"
+  },
+  {
+    "id": "371",
+    "character": "窗",
+    "pinyin": "chuāng",
+    "vietnamese": "cửa sổ",
+    "example": "窗户 (chuāng hu) - cửa sổ"
+  },
+  {
+    "id": "372",
+    "character": "墙",
+    "pinyin": "qiáng",
+    "vietnamese": "tường",
+    "example": "墙壁 (qiáng bì) - bức tường"
+  },
+  {
+    "id": "373",
+    "character": "爸",
+    "pinyin": "bà",
+    "vietnamese": "bố",
+    "example": "爸爸 (bà ba) - bố"
+  },
+  {
+    "id": "374",
+    "character": "妈",
+    "pinyin": "mā",
+    "vietnamese": "mẹ",
+    "example": "妈妈 (mā ma) - mẹ"
+  },
+  {
+    "id": "375",
+    "character": "哥",
+    "pinyin": "gē",
+    "vietnamese": "anh",
+    "example": "哥哥 (gē ge) - anh trai"
+  },
+  {
+    "id": "376",
+    "character": "姐",
+    "pinyin": "jiě",
+    "vietnamese": "chị",
+    "example": "姐姐 (jiě jie) - chị gái"
+  },
+  {
+    "id": "377",
+    "character": "弟",
+    "pinyin": "dì",
+    "vietnamese": "em trai",
+    "example": "弟弟 (dì di) - em trai"
+  },
+  {
+    "id": "378",
+    "character": "妹",
+    "pinyin": "mèi",
+    "vietnamese": "em gái",
+    "example": "妹妹 (mèi mei) - em gái"
+  },
+  {
+    "id": "379",
+    "character": "爷",
+    "pinyin": "yé",
+    "vietnamese": "ông nội",
+    "example": "爷爷 (yé ye) - ông nội"
+  },
+  {
+    "id": "380",
+    "character": "奶",
+    "pinyin": "nǎi",
+    "vietnamese": "bà nội, sữa",
+    "example": "奶奶 (nǎi nai) - bà nội"
+  },
+  {
+    "id": "381",
+    "character": "外",
+    "pinyin": "wài",
+    "vietnamese": "ngoại, bên ngoài",
+    "example": "外婆 (wài pó) - bà ngoại"
+  },
+  {
+    "id": "382",
+    "character": "夫",
+    "pinyin": "fū",
+    "vietnamese": "chồng",
+    "example": "丈夫 (zhàng fu) - chồng"
+  },
+  {
+    "id": "383",
+    "character": "妻",
+    "pinyin": "qī",
+    "vietnamese": "vợ",
+    "example": "妻子 (qī zi) - vợ"
+  },
+  {
+    "id": "384",
+    "character": "儿",
+    "pinyin": "ér",
+    "vietnamese": "con trai",
+    "example": "儿子 (ér zi) - con trai"
+  },
+  {
+    "id": "385",
+    "character": "女",
+    "pinyin": "nǚ",
+    "vietnamese": "con gái, nữ",
+    "example": "女儿 (nǚ ér) - con gái"
+  },
+  {
+    "id": "386",
+    "character": "医",
+    "pinyin": "yī",
+    "vietnamese": "bác sĩ",
+    "example": "医生 (yī shēng) - bác sĩ"
+  },
+  {
+    "id": "387",
+    "character": "师",
+    "pinyin": "shī",
+    "vietnamese": "thầy",
+    "example": "老师 (lǎo shī) - giáo viên"
+  },
+  {
+    "id": "388",
+    "character": "司",
+    "pinyin": "sī",
+    "vietnamese": "lái xe",
+    "example": "司机 (sī jī) - tài xế"
+  },
+  {
+    "id": "389",
+    "character": "警",
+    "pinyin": "jǐng",
+    "vietnamese": "cảnh sát",
+    "example": "警察 (jǐng chá) - cảnh sát"
+  },
+  {
+    "id": "390",
+    "character": "厨",
+    "pinyin": "chú",
+    "vietnamese": "đầu bếp",
+    "example": "厨师 (chú shī) - đầu bếp"
+  },
+  {
+    "id": "391",
+    "character": "护",
+    "pinyin": "hù",
+    "vietnamese": "y tá",
+    "example": "护士 (hù shì) - y tá"
+  },
+  {
+    "id": "392",
+    "character": "歌",
+    "pinyin": "gē",
+    "vietnamese": "ca sĩ, bài hát",
+    "example": "歌手 (gē shǒu) - ca sĩ"
+  },
+  {
+    "id": "393",
+    "character": "演",
+    "pinyin": "yǎn",
+    "vietnamese": "diễn",
+    "example": "演员 (yǎn yuán) - diễn viên"
+  },
+  {
+    "id": "394",
+    "character": "农",
+    "pinyin": "nóng",
+    "vietnamese": "nông dân",
+    "example": "农民 (nóng mín) - nông dân"
+  },
+  {
+    "id": "395",
+    "character": "工",
+    "pinyin": "gōng",
+    "vietnamese": "công nhân",
+    "example": "工人 (gōng rén) - công nhân"
+  },
+  {
+    "id": "396",
+    "character": "衣",
+    "pinyin": "yī",
+    "vietnamese": "áo",
+    "example": "衣服 (yī fu) - quần áo"
+  },
+  {
+    "id": "397",
+    "character": "裤",
+    "pinyin": "kù",
+    "vietnamese": "quần",
+    "example": "裤子 (kù zi) - quần"
+  },
+  {
+    "id": "398",
+    "character": "裙",
+    "pinyin": "qún",
+    "vietnamese": "váy",
+    "example": "裙子 (qún zi) - váy"
+  },
+  {
+    "id": "399",
+    "character": "鞋",
+    "pinyin": "xié",
+    "vietnamese": "giày",
+    "example": "鞋子 (xié zi) - giày"
+  },
+  {
+    "id": "400",
+    "character": "袜",
+    "pinyin": "wà",
+    "vietnamese": "tất, vớ",
+    "example": "袜子 (wà zi) - tất"
+  },
+  {
+    "id": "401",
+    "character": "帽",
+    "pinyin": "mào",
+    "vietnamese": "mũ",
+    "example": "帽子 (mào zi) - mũ"
+  },
+  {
+    "id": "402",
+    "character": "伞",
+    "pinyin": "sǎn",
+    "vietnamese": "ô, dù",
+    "example": "雨伞 (yǔ sǎn) - ô che mưa"
+  },
+  {
+    "id": "403",
+    "character": "包",
+    "pinyin": "bāo",
+    "vietnamese": "túi xách",
+    "example": "背包 (bèi bāo) - ba lô"
+  },
+  {
+    "id": "404",
+    "character": "表",
+    "pinyin": "biǎo",
+    "vietnamese": "đồng hồ",
+    "example": "手表 (shǒu biǎo) - đồng hồ đeo tay"
+  },
+  {
+    "id": "405",
+    "character": "镜",
+    "pinyin": "jìng",
+    "vietnamese": "kính",
+    "example": "眼镜 (yǎn jìng) - kính mắt"
+  },
+  {
+    "id": "406",
+    "character": "跑",
+    "pinyin": "pǎo",
+    "vietnamese": "chạy",
+    "example": "跑步 (pǎo bù) - chạy bộ"
+  },
+  {
+    "id": "407",
+    "character": "跳",
+    "pinyin": "tiào",
+    "vietnamese": "nhảy",
+    "example": "跳舞 (tiào wǔ) - nhảy múa"
+  },
+  {
+    "id": "408",
+    "character": "游",
+    "pinyin": "yóu",
+    "vietnamese": "bơi",
+    "example": "游泳 (yóu yǒng) - bơi lội"
+  },
+  {
+    "id": "409",
+    "character": "踢",
+    "pinyin": "tī",
+    "vietnamese": "đá",
+    "example": "踢足球 (tī zú qiú) - đá bóng"
+  },
+  {
+    "id": "410",
+    "character": "打",
+    "pinyin": "dǎ",
+    "vietnamese": "đánh",
+    "example": "打篮球 (dǎ lán qiú) - chơi bóng rổ"
+  },
+  {
+    "id": "411",
+    "character": "唱",
+    "pinyin": "chàng",
+    "vietnamese": "hát",
+    "example": "唱歌 (chàng gē) - hát"
+  },
+  {
+    "id": "412",
+    "character": "画",
+    "pinyin": "huà",
+    "vietnamese": "vẽ",
+    "example": "画画 (huà huà) - vẽ tranh"
+  },
+  {
+    "id": "413",
+    "character": "弹",
+    "pinyin": "tán",
+    "vietnamese": "chơi đàn",
+    "example": "弹钢琴 (tán gāng qín) - chơi piano"
+  },
+  {
+    "id": "414",
+    "character": "拍",
+    "pinyin": "pāi",
+    "vietnamese": "chụp",
+    "example": "拍照 (pāi zhào) - chụp ảnh"
+  },
+  {
+    "id": "415",
+    "character": "旅",
+    "pinyin": "lǚ",
+    "vietnamese": "du lịch",
+    "example": "旅游 (lǚ yóu) - du lịch"
+  },
+  {
+    "id": "416",
+    "character": "电",
+    "pinyin": "diàn",
+    "vietnamese": "điện",
+    "example": "电脑 (diàn nǎo) - máy tính"
+  },
+  {
+    "id": "417",
+    "character": "手",
+    "pinyin": "shǒu",
+    "vietnamese": "tay",
+    "example": "手机 (shǒu jī) - điện thoại"
+  },
+  {
+    "id": "418",
+    "character": "网",
+    "pinyin": "wǎng",
+    "vietnamese": "mạng",
+    "example": "网络 (wǎng luò) - mạng internet"
+  },
+  {
+    "id": "419",
+    "character": "视",
+    "pinyin": "shì",
+    "vietnamese": "nhìn, thị",
+    "example": "电视 (diàn shì) - tivi"
+  },
+  {
+    "id": "420",
+    "character": "影",
+    "pinyin": "yǐng",
+    "vietnamese": "phim, bóng",
+    "example": "电影 (diàn yǐng) - phim"
+  },
+  {
+    "id": "421",
+    "character": "音",
+    "pinyin": "yīn",
+    "vietnamese": "âm",
+    "example": "音乐 (yīn yuè) - âm nhạc"
+  },
+  {
+    "id": "422",
+    "character": "乐",
+    "pinyin": "yuè",
+    "vietnamese": "nhạc",
+    "example": "快乐 (kuài lè) - vui vẻ"
+  },
+  {
+    "id": "423",
+    "character": "照",
+    "pinyin": "zhào",
+    "vietnamese": "ảnh",
+    "example": "照片 (zhào piàn) - bức ảnh"
+  },
+  {
+    "id": "424",
+    "character": "相",
+    "pinyin": "xiàng",
+    "vietnamese": "máy ảnh",
+    "example": "相机 (xiàng jī) - máy ảnh"
+  },
+  {
+    "id": "425",
+    "character": "机",
+    "pinyin": "jī",
+    "vietnamese": "máy",
+    "example": "飞机 (fēi jī) - máy bay"
+  },
+  {
+    "id": "426",
+    "character": "车",
+    "pinyin": "chē",
+    "vietnamese": "xe",
+    "example": "汽车 (qì chē) - ô tô"
+  },
+  {
+    "id": "427",
+    "character": "船",
+    "pinyin": "chuán",
+    "vietnamese": "tàu, thuyền",
+    "example": "轮船 (lún chuán) - tàu thủy"
+  },
+  {
+    "id": "428",
+    "character": "铁",
+    "pinyin": "tiě",
+    "vietnamese": "sắt",
+    "example": "地铁 (dì tiě) - tàu điện ngầm"
+  },
+  {
+    "id": "429",
+    "character": "公",
+    "pinyin": "gōng",
+    "vietnamese": "công",
+    "example": "公交车 (gōng jiāo chē) - xe buýt"
+  },
+  {
+    "id": "430",
+    "character": "路",
+    "pinyin": "lù",
+    "vietnamese": "đường",
+    "example": "马路 (mǎ lù) - đường phố"
+  },
+  {
+    "id": "431",
+    "character": "桥",
+    "pinyin": "qiáo",
+    "vietnamese": "cầu",
+    "example": "大桥 (dà qiáo) - cây cầu lớn"
+  },
+  {
+    "id": "432",
+    "character": "楼",
+    "pinyin": "lóu",
+    "vietnamese": "tầng, lầu",
+    "example": "楼上 (lóu shàng) - trên lầu"
+  },
+  {
+    "id": "433",
+    "character": "饭",
+    "pinyin": "fàn",
+    "vietnamese": "cơm",
+    "example": "吃饭 (chī fàn) - ăn cơm"
+  },
+  {
+    "id": "434",
+    "character": "菜",
+    "pinyin": "cài",
+    "vietnamese": "rau, món ăn",
+    "example": "蔬菜 (shū cài) - rau củ"
+  },
+  {
+    "id": "435",
+    "character": "肉",
+    "pinyin": "ròu",
+    "vietnamese": "thịt",
+    "example": "牛肉 (niú ròu) - thịt bò"
+  },
+  {
+    "id": "436",
+    "character": "鸡",
+    "pinyin": "jī",
+    "vietnamese": "gà",
+    "example": "鸡肉 (jī ròu) - thịt gà"
+  },
+  {
+    "id": "437",
+    "character": "鱼",
+    "pinyin": "yú",
+    "vietnamese": "cá",
+    "example": "鱼肉 (yú ròu) - thịt cá"
+  },
+  {
+    "id": "438",
+    "character": "虾",
+    "pinyin": "xiā",
+    "vietnamese": "tôm",
+    "example": "大虾 (dà xiā) - tôm lớn"
+  },
+  {
+    "id": "439",
+    "character": "蛋",
+    "pinyin": "dàn",
+    "vietnamese": "trứng",
+    "example": "鸡蛋 (jī dàn) - trứng gà"
+  },
+  {
+    "id": "440",
+    "character": "汤",
+    "pinyin": "tāng",
+    "vietnamese": "canh",
+    "example": "鸡汤 (jī tāng) - canh gà"
+  },
+  {
+    "id": "441",
+    "character": "咖",
+    "pinyin": "kā",
+    "vietnamese": "cà phê",
+    "example": "咖啡 (kā fēi) - cà phê"
+  },
+  {
+    "id": "442",
+    "character": "啤",
+    "pinyin": "pí",
+    "vietnamese": "bia",
+    "example": "啤酒 (pí jiǔ) - bia"
+  },
+  {
+    "id": "443",
+    "character": "果",
+    "pinyin": "guǒ",
+    "vietnamese": "quả, trái",
+    "example": "水果 (shuǐ guǒ) - trái cây"
+  },
+  {
+    "id": "444",
+    "character": "瓜",
+    "pinyin": "guā",
+    "vietnamese": "dưa",
+    "example": "西瓜 (xī guā) - dưa hấu"
+  },
+  {
+    "id": "445",
+    "character": "桃",
+    "pinyin": "táo",
+    "vietnamese": "đào",
+    "example": "桃子 (táo zi) - quả đào"
+  },
+  {
+    "id": "446",
+    "character": "梨",
+    "pinyin": "lí",
+    "vietnamese": "lê",
+    "example": "梨子 (lí zi) - quả lê"
+  },
+  {
+    "id": "447",
+    "character": "橙",
+    "pinyin": "chéng",
+    "vietnamese": "cam",
+    "example": "橙子 (chéng zi) - quả cam"
+  },
+  {
+    "id": "448",
+    "character": "萄",
+    "pinyin": "táo",
+    "vietnamese": "nho",
+    "example": "葡萄 (pú tao) - nho"
+  },
+  {
+    "id": "449",
+    "character": "蕉",
+    "pinyin": "jiāo",
+    "vietnamese": "chuối",
+    "example": "香蕉 (xiāng jiāo) - chuối"
+  },
+  {
+    "id": "450",
+    "character": "莓",
+    "pinyin": "méi",
+    "vietnamese": "dâu",
+    "example": "草莓 (cǎo méi) - dâu tây"
+  },
+  {
+    "id": "451",
+    "character": "身",
+    "pinyin": "shēn",
+    "vietnamese": "thân, cơ thể",
+    "example": "身体 (shēn tǐ) - cơ thể"
+  },
+  {
+    "id": "452",
+    "character": "头",
+    "pinyin": "tóu",
+    "vietnamese": "đầu",
+    "example": "头发 (tóu fa) - tóc"
+  },
+  {
+    "id": "453",
+    "character": "脸",
+    "pinyin": "liǎn",
+    "vietnamese": "mặt",
+    "example": "洗脸 (xǐ liǎn) - rửa mặt"
+  },
+  {
+    "id": "454",
+    "character": "眼",
+    "pinyin": "yǎn",
+    "vietnamese": "mắt",
+    "example": "眼睛 (yǎn jing) - đôi mắt"
+  },
+  {
+    "id": "455",
+    "character": "耳",
+    "pinyin": "ěr",
+    "vietnamese": "tai",
+    "example": "耳朵 (ěr duo) - cái tai"
+  },
+  {
+    "id": "456",
+    "character": "鼻",
+    "pinyin": "bí",
+    "vietnamese": "mũi",
+    "example": "鼻子 (bí zi) - cái mũi"
+  },
+  {
+    "id": "457",
+    "character": "嘴",
+    "pinyin": "zuǐ",
+    "vietnamese": "miệng",
+    "example": "嘴巴 (zuǐ ba) - cái miệng"
+  },
+  {
+    "id": "458",
+    "character": "牙",
+    "pinyin": "yá",
+    "vietnamese": "răng",
+    "example": "牙齿 (yá chǐ) - răng"
+  },
+  {
+    "id": "459",
+    "character": "舌",
+    "pinyin": "shé",
+    "vietnamese": "lưỡi",
+    "example": "舌头 (shé tou) - cái lưỡi"
+  },
+  {
+    "id": "460",
+    "character": "脚",
+    "pinyin": "jiǎo",
+    "vietnamese": "chân",
+    "example": "脚步 (jiǎo bù) - bước chân"
+  },
+  {
+    "id": "461",
+    "character": "腿",
+    "pinyin": "tuǐ",
+    "vietnamese": "đùi, chân",
+    "example": "大腿 (dà tuǐ) - đùi"
+  },
+  {
+    "id": "462",
+    "character": "指",
+    "pinyin": "zhǐ",
+    "vietnamese": "ngón tay",
+    "example": "手指 (shǒu zhǐ) - ngón tay"
+  },
+  {
+    "id": "463",
+    "character": "心",
+    "pinyin": "xīn",
+    "vietnamese": "tim, trái tim",
+    "example": "心脏 (xīn zàng) - trái tim"
+  },
+  {
+    "id": "464",
+    "character": "肚",
+    "pinyin": "dù",
+    "vietnamese": "bụng",
+    "example": "肚子 (dù zi) - cái bụng"
+  },
+  {
+    "id": "465",
+    "character": "背",
+    "pinyin": "bèi",
+    "vietnamese": "lưng",
+    "example": "背部 (bèi bù) - lưng"
+  },
+  {
+    "id": "466",
+    "character": "数",
+    "pinyin": "shù",
+    "vietnamese": "số",
+    "example": "数学 (shù xué) - toán học"
+  },
+  {
+    "id": "467",
+    "character": "语",
+    "pinyin": "yǔ",
+    "vietnamese": "ngữ, tiếng",
+    "example": "汉语 (hàn yǔ) - tiếng Trung"
+  },
+  {
+    "id": "468",
+    "character": "英",
+    "pinyin": "yīng",
+    "vietnamese": "Anh",
+    "example": "英语 (yīng yǔ) - tiếng Anh"
+  },
+  {
+    "id": "469",
+    "character": "历",
+    "pinyin": "lì",
+    "vietnamese": "lịch sử",
+    "example": "历史 (lì shǐ) - lịch sử"
+  },
+  {
+    "id": "470",
+    "character": "理",
+    "pinyin": "lǐ",
+    "vietnamese": "lý",
+    "example": "地理 (dì lǐ) - địa lý"
+  },
+  {
+    "id": "471",
+    "character": "化",
+    "pinyin": "huà",
+    "vietnamese": "hóa",
+    "example": "化学 (huà xué) - hóa học"
+  },
+  {
+    "id": "472",
+    "character": "物",
+    "pinyin": "wù",
+    "vietnamese": "vật",
+    "example": "物理 (wù lǐ) - vật lý"
+  },
+  {
+    "id": "473",
+    "character": "体",
+    "pinyin": "tǐ",
+    "vietnamese": "thể",
+    "example": "体育 (tǐ yù) - thể dục"
+  },
+  {
+    "id": "474",
+    "character": "美",
+    "pinyin": "měi",
+    "vietnamese": "mỹ, đẹp",
+    "example": "美术 (měi shù) - mỹ thuật"
+  },
+  {
+    "id": "475",
+    "character": "课",
+    "pinyin": "kè",
+    "vietnamese": "bài, lớp",
+    "example": "上课 (shàng kè) - lên lớp"
+  },
+  {
+    "id": "476",
+    "character": "试",
+    "pinyin": "shì",
+    "vietnamese": "thử, thi",
+    "example": "考试 (kǎo shì) - thi cử"
+  },
+  {
+    "id": "477",
+    "character": "题",
+    "pinyin": "tí",
+    "vietnamese": "đề",
+    "example": "问题 (wèn tí) - câu hỏi"
+  },
+  {
+    "id": "478",
+    "character": "答",
+    "pinyin": "dá",
+    "vietnamese": "đáp",
+    "example": "回答 (huí dá) - trả lời"
+  },
+  {
+    "id": "479",
+    "character": "笔",
+    "pinyin": "bǐ",
+    "vietnamese": "bút",
+    "example": "铅笔 (qiān bǐ) - bút chì"
+  },
+  {
+    "id": "480",
+    "character": "纸",
+    "pinyin": "zhǐ",
+    "vietnamese": "giấy",
+    "example": "白纸 (bái zhǐ) - giấy trắng"
+  },
+  {
+    "id": "481",
+    "character": "零",
+    "pinyin": "líng",
+    "vietnamese": "không, số 0",
+    "example": "零分 (líng fēn) - 0 điểm"
+  },
+  {
+    "id": "482",
+    "character": "一",
+    "pinyin": "yī",
+    "vietnamese": "một",
+    "example": "一个 (yī gè) - một cái"
+  },
+  {
+    "id": "483",
+    "character": "二",
+    "pinyin": "èr",
+    "vietnamese": "hai",
+    "example": "二月 (èr yuè) - tháng 2"
+  },
+  {
+    "id": "484",
+    "character": "三",
+    "pinyin": "sān",
+    "vietnamese": "ba",
+    "example": "三天 (sān tiān) - ba ngày"
+  },
+  {
+    "id": "485",
+    "character": "四",
+    "pinyin": "sì",
+    "vietnamese": "bốn",
+    "example": "四季 (sì jì) - bốn mùa"
+  },
+  {
+    "id": "486",
+    "character": "五",
+    "pinyin": "wǔ",
+    "vietnamese": "năm",
+    "example": "五岁 (wǔ suì) - năm tuổi"
+  },
+  {
+    "id": "487",
+    "character": "六",
+    "pinyin": "liù",
+    "vietnamese": "sáu",
+    "example": "六点 (liù diǎn) - sáu giờ"
+  },
+  {
+    "id": "488",
+    "character": "七",
+    "pinyin": "qī",
+    "vietnamese": "bảy",
+    "example": "七月 (qī yuè) - tháng 7"
+  },
+  {
+    "id": "489",
+    "character": "八",
+    "pinyin": "bā",
+    "vietnamese": "tám",
+    "example": "八百 (bā bǎi) - tám trăm"
+  },
+  {
+    "id": "490",
+    "character": "九",
+    "pinyin": "jiǔ",
+    "vietnamese": "chín",
+    "example": "九千 (jiǔ qiān) - chín nghìn"
+  },
+  {
+    "id": "491",
+    "character": "十",
+    "pinyin": "shí",
+    "vietnamese": "mười",
+    "example": "十万 (shí wàn) - một trăm nghìn"
+  },
+  {
+    "id": "492",
+    "character": "百",
+    "pinyin": "bǎi",
+    "vietnamese": "trăm",
+    "example": "一百 (yī bǎi) - một trăm"
+  },
+  {
+    "id": "493",
+    "character": "千",
+    "pinyin": "qiān",
+    "vietnamese": "nghìn",
+    "example": "一千 (yī qiān) - một nghìn"
+  },
+  {
+    "id": "494",
+    "character": "万",
+    "pinyin": "wàn",
+    "vietnamese": "vạn, mười nghìn",
+    "example": "一万 (yī wàn) - mười nghìn"
+  },
+  {
+    "id": "495",
+    "character": "亿",
+    "pinyin": "yì",
+    "vietnamese": "trăm triệu",
+    "example": "一亿 (yī yì) - một trăm triệu"
+  },
+  {
+    "id": "496",
+    "character": "第",
+    "pinyin": "dì",
+    "vietnamese": "thứ",
+    "example": "第一 (dì yī) - thứ nhất"
+  },
+  {
+    "id": "497",
+    "character": "半",
+    "pinyin": "bàn",
+    "vietnamese": "nửa",
+    "example": "一半 (yī bàn) - một nửa"
+  },
+  {
+    "id": "498",
+    "character": "双",
+    "pinyin": "shuāng",
+    "vietnamese": "đôi",
+    "example": "一双 (yī shuāng) - một đôi"
+  },
+  {
+    "id": "499",
+    "character": "对",
+    "pinyin": "duì",
+    "vietnamese": "cặp, đúng",
+    "example": "一对 (yī duì) - một cặp"
+  },
+  {
+    "id": "500",
+    "character": "些",
+    "pinyin": "xiē",
+    "vietnamese": "một số",
+    "example": "一些 (yī xiē) - một số"
+  }
+]

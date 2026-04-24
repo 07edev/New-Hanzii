@@ -1,0 +1,225 @@
+
+> backend@1.0.0 dev
+> nodemon --ext ts,js --exec "ts-node --transpile-only src/index.ts"
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts,js[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server running on http://localhost:3000
+[0mGET /api/decks [36m304[0m 361.818 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [32m200[0m 49.152 ms - 1051[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 84.163 ms - 2745[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxapxw0000rguhu7vwo1x6 [32m200[0m 48.537 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxapxw0000rguhu7vwo1x6 [32m200[0m 4.474 ms - 16[0m
+[0mGET /api/decks [36m304[0m 278.936 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [32m200[0m 63.124 ms - 1051[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 103.599 ms - 2745[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 20.056 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 4.263 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 3.056 ms - 16[0m
+[0mDELETE /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxapxw0000rguhu7vwo1x6 [32m200[0m 60.019 ms - 16[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [32m200[0m 39.744 ms - 688[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 43.040 ms - 2382[0m
+[0mGET /api/decks [32m200[0m 17.810 ms - 324[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 2.622 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 7.586 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ override existing { override: true }
+Server running on http://localhost:3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ enable debugging { debug: true }
+Server running on http://localhost:3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ enable debugging { debug: true }
+Server running on http://localhost:3000
+[0mPOST /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [32m201[0m 385.275 ms - 384[0m
+[AI] Starting verify for 爱 cmocxyf7i0000ekuh9ofai1zk
+[AI] Verify result: true 
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 101.142 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 5.771 ms - 16[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ enable debugging { debug: true }
+Server running on http://localhost:3000
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 457.317 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 5.958 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 5.324 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 5.007 ms - 16[0m
+[0mPATCH /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 5.196 ms - 16[0m
+[0mGET /api/decks [32m200[0m 53.555 ms - 324[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 66.635 ms - 2812[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [32m200[0m 57.258 ms - 1118[0m
+[0mGET /api/decks [36m304[0m 11.270 ms - -[0m
+[0mGET /api/decks [36m304[0m 144.674 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 150.515 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 145.326 ms - -[0m
+[0mGET /api/decks [36m304[0m 11.244 ms - -[0m
+[0mGET /api/decks [36m304[0m 4.132 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 49.060 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 44.996 ms - -[0m
+[0mGET /api/decks [36m304[0m 111.761 ms - -[0m
+[0mGET /api/decks [36m304[0m 77.407 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 37.080 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 42.129 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Server running on http://localhost:3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌁ auth for agents [www.vestauth.com]
+Server running on http://localhost:3000
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ suppress logs { quiet: true }
+Server running on http://localhost:3000
+[0mGET /api/dictionary/search?q=l%C3%A0m%20nhi%E1%BB%81u%20c%C3%B4ng%20nh%E1%BB%8F&limit=5 [32m200[0m 313.400 ms - 382[0m
+[0mGET /api/decks [36m304[0m 160.675 ms - -[0m
+[0mGET /api/decks [36m304[0m 58.698 ms - -[0m
+[0mGET /api/decks [36m304[0m 98.971 ms - -[0m
+[0mGET /api/decks [36m304[0m 7.712 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 121.682 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 75.339 ms - -[0m
+[0mGET /api/decks [36m304[0m 125.715 ms - -[0m
+[0mGET /api/decks [36m304[0m 51.304 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 158.484 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 151.521 ms - -[0m
+[0mDELETE /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxyf7i0000ekuh9ofai1zk [32m200[0m 32.099 ms - 16[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [32m200[0m 4.061 ms - 728[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 8.702 ms - 2422[0m
+[0mDELETE /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words/cmocxbkrk0001rguhc1uwj1b9 [32m200[0m 4.460 ms - 16[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [32m200[0m 3.654 ms - 26[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 5.639 ms - 1720[0m
+[0mGET /api/dictionary/search?q=l&limit=20 [32m200[0m 103.279 ms - 4177[0m
+[0mGET /api/decks [32m200[0m 137.401 ms - 324[0m
+[0mGET /api/decks [36m304[0m 270.350 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 69.240 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 65.085 ms - -[0m
+[0mGET /api/dictionary/search?q=d&limit=20 [32m200[0m 102.137 ms - 4131[0m
+[0mPOST /api/decks/cmo9dq7zv0004hcuh55w1ji7j/words [32m201[0m 178.990 ms - 181[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 6.251 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 40.133 ms - 2017[0m
+[0mGET /api/decks [32m200[0m 7.976 ms - 324[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [36m304[0m 2.939 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 8.035 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server running on http://localhost:3000
+[0mGET /api/decks [32m200[0m 517.926 ms - 292[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [33m404[0m 1.714 ms - 187[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [32m200[0m 16.445 ms - 2000[0m
+[0mGET /api/decks [36m304[0m 202.710 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j/custom-words [33m404[0m 3.307 ms - 187[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 14.976 ms - -[0m
+[0mGET /api/decks [36m304[0m 142.726 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 19.743 ms - -[0m
+[0mGET /api/decks [36m304[0m 54.877 ms - -[0m
+[0mGET /api/decks [36m304[0m 5.766 ms - -[0m
+[0mGET /api/decks [36m304[0m 109.184 ms - -[0m
+[0mGET /api/decks/cmo9dq7zv0004hcuh55w1ji7j [36m304[0m 18.346 ms - -[0m
+[0mGET /api/dictionary/word/cmo91pjhg001kxguh2qjxftiw [32m200[0m 326.058 ms - 368[0m
+[0mGET /api/dictionary/word/cmo91pjhf0002xguhzf2ioyjy [32m200[0m 10.231 ms - 370[0m
+[0mGET /api/decks [36m304[0m 39.272 ms - -[0m
+[0mGET /api/decks [36m304[0m 5.306 ms - -[0m
+[0mGET /api/decks [32m200[0m 167.857 ms - 292[0m
+[0mGET /api/decks [36m304[0m 747.012 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Server running on http://localhost:3000
+[0mGET /api/decks [36m304[0m 582.850 ms - -[0m
+[0mPATCH /api/auth/profile [32m200[0m 120.350 ms - 209[0m
+[0mPATCH /api/auth/profile [32m200[0m 3.092 ms - 213[0m
+[0mPATCH /api/auth/profile [32m200[0m 37.426 ms - 210[0m
+[0mGET /api/decks [36m304[0m 124.555 ms - -[0m
+[0mGET /api/auth/me [32m200[0m 265.535 ms - 171[0m
+[0mGET /api/auth/me [32m200[0m 72.872 ms - 171[0m
+[0mGET /api/auth/me [36m304[0m 5.126 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 30.759 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 163.513 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 95.909 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 2.354 ms - -[0m
+[0mPATCH /api/auth/change-password [32m200[0m 267.683 ms - 16[0m
+[0mPOST /api/auth/login [33m401[0m 201.226 ms - 67[0m
+[0mPOST /api/auth/login [32m200[0m 70.824 ms - 463[0m
+[0mGET /api/auth/me [36m304[0m 2.934 ms - -[0m
+[0mPOST /api/auth/login [33m401[0m 74.125 ms - 67[0m
+[0mPOST /api/auth/login [32m200[0m 75.781 ms - 463[0m
+[0mGET /api/auth/me [36m304[0m 1.928 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 196.057 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 78.334 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 6.360 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Server running on http://localhost:3000
+[0mGET /api/auth/me [36m304[0m 240.302 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 42.011 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 36.608 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 85.666 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 15.824 ms - -[0m
+PayloadTooLargeError: request entity too large
+    at readStream (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\raw-body\index.js:163:17)
+    at getRawBody (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\raw-body\index.js:116:12)
+    at read (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\body-parser\lib\read.js:113:3)
+    at jsonParser (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:342:13)
+    at C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:291:5)
+    at logger (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\morgan\index.js:144:5)
+[0mPATCH /api/auth/profile [31m500[0m 75.219 ms - 49[0m
+[0mGET /api/auth/me [36m304[0m 288.681 ms - -[0m
+PayloadTooLargeError: request entity too large
+    at readStream (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\raw-body\index.js:163:17)
+    at getRawBody (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\raw-body\index.js:116:12)
+    at read (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\body-parser\lib\read.js:113:3)
+    at jsonParser (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:342:13)
+    at C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:291:5)
+    at logger (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\morgan\index.js:144:5)
+[0mPATCH /api/auth/profile [31m500[0m 3.746 ms - 49[0m
+[0mGET /api/auth/me [36m304[0m 5.383 ms - -[0m
+PayloadTooLargeError: request entity too large
+    at readStream (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\raw-body\index.js:163:17)
+    at getRawBody (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\raw-body\index.js:116:12)
+    at read (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\body-parser\lib\read.js:113:3)
+    at jsonParser (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:342:13)
+    at C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:297:9
+    at processParams (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\router\index.js:291:5)
+    at logger (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\morgan\index.js:144:5)
+[0mPATCH /api/auth/profile [31m500[0m 2.234 ms - 49[0m
+[0mGET /api/auth/me [36m304[0m 109.625 ms - -[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `ts-node --transpile-only src/index.ts`[39m
+◇ injected env (5) from .env // tip: ⌘ suppress logs { quiet: true }
+Server running on http://localhost:3000
+[0mPATCH /api/auth/profile [32m200[0m 346.642 ms - 158711[0m
+[0mPATCH /api/auth/profile [32m200[0m 6.574 ms - 158711[0m
+[0mGET /api/auth/me [32m200[0m 9.907 ms - 158672[0m
+[0mGET /api/auth/me [36m304[0m 3.434 ms - -[0m
+[0mPOST /api/auth/login [33m401[0m 247.520 ms - 67[0m
+[0mPOST /api/auth/login [32m200[0m 91.140 ms - 158964[0m
+[0mGET /api/auth/me [32m200[0m 4.757 ms - 158672[0m
+[0mGET /api/auth/me [36m304[0m 4.159 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 2.762 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 147.477 ms - -[0m
+[0mGET /api/auth/me [36m304[0m 270.760 ms - -[0m
+[0mGET /api/decks [36m304[0m 178.162 ms - -[0m

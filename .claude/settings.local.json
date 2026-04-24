@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:hanzii.net)",
+      "Bash(curl -s -X POST http://localhost:3000/api/auth/login -H \"Content-Type: application/json\" -d \"{\\\\\"email\\\\\":\\\\\"hiep20072005@gmail.com\\\\\",\\\\\"password\\\\\":\\\\\"hieplk123\\\\\"}\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/auth/register -H \"Content-Type: application/json\" -d \"{\\\\\"email\\\\\":\\\\\"test@gmail.com\\\\\",\\\\\"username\\\\\":\\\\\"test123\\\\\",\\\\\"password\\\\\":\\\\\"123456\\\\\",\\\\\"displayName\\\\\":\\\\\"Test\\\\\"}\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/srs/review -H \"Content-Type: application/json\" -d '{\"wordId\":\"test\",\"quality\":5}')"
+    ]
+  }
+}

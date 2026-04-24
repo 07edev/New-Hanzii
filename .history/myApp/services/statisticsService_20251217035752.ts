@@ -1,0 +1,166 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+
+export interface QuizResult {
+  id: string;
+  category: string;
+  categoryName: string;
+  score: number;
+  total: number;
+  percentage: number;
+  date: string;
+}
+
+export interface Statistics {
+  totalSearches: number;
+  totalQuizzes: number;
+  totalCorrectAnswers: number;
+  totalQuestions: number;
+  wordsLearned: string[]; // IDs của từ đã học
+  quizHistory: QuizResult[];
+  lastStudyDate: string | null;
+  streakDays: number;
+}
+
+const STATS_KEY = '@hanzii_statistics';
+
+const defaultStats: Statistics = {
+  totalSearches: 0,
+  totalQuizzes: 0,
+  totalCorrectAnswers: 0,
+  totalQuestions: 0,
+  wordsLearned: [],
+  quizHistory: [],
+  lastStudyDate: null,
+  streakDays: 0,
+};
+
+class StatisticsService {
+  private stats: Statistics = { ...defaultStats };
+  private loaded = false;
+
+  async load(): Promise<Statistics> {
+    try {
+      const data = await AsyncStorage.getItem(STATS_KEY);
+      if (data) {
+        this.stats = { ...defaultStats, ...JSON.parse(data) };
+      }
+      this.loaded = true;
+      return this.stats;
+    } catch (error) {
+      console.error('Error loading statistics:', error);
+      return this.stats;
+    }
+  }
+
+  private async save(): Promise<void> {
+    try {
+      await AsyncStorage.setItem(STATS_KEY, JSON.stringify(this.stats));
+    } catch (error) {
+      console.error('Error saving statistics:', error);
+    }
+  }
+
+  async getStats(): Promise<Statistics> {
+    // Luôn load lại từ storage để đảm bảo data mới nhất
+    await this.load();
+    return { ...this.stats };
+  }
+
+  // Ghi nhận một lần tra cứu
+  async recordSearch(wordId?: string): Promise<void> {
+    if (!this.loaded) await this.load();
+    
+    this.stats.totalSearches++;
+    
+    if (wordId && !this.stats.wordsLearned.includes(wordId)) {
+      this.stats.wordsLearned.push(wordId);
+    }
+    
+    this.updateStreak();
+    await this.save();
+  }
+
+  // Ghi nhận kết quả quiz
+  async recordQuizResult(
+    category: string,
+    categoryName: string,
+    score: number,
+    total: number
+  ): Promise<void> {
+    if (!this.loaded) await this.load();
+
+    const result: QuizResult = {
+      id: Date.now().toString(),
+      category,
+      categoryName,
+      score,
+      total,
+      percentage: Math.round((score / total) * 100),
+      date: new Date().toISOString(),
+    };
+
+    this.stats.totalQuizzes++;
+    this.stats.totalCorrectAnswers += score;
+    this.stats.totalQuestions += total;
+    this.stats.quizHistory.unshift(result); // Thêm vào đầu
+    
+    // Giữ tối đa 50 kết quả gần nhất
+    if (this.stats.quizHistory.length > 50) {
+      this.stats.quizHistory = this.stats.quizHistory.slice(0, 50);
+    }
+
+    this.updateStreak();
+    await this.save();
+  }
+
+  // Đánh dấu từ đã học
+  async markWordLearned(wordId: string): Promise<void> {
+    if (!this.loaded) await this.load();
+    
+    if (!this.stats.wordsLearned.includes(wordId)) {
+      this.stats.wordsLearned.push(wordId);
+      await this.save();
+    }
+  }
+
+  private updateStreak(): void {
+    const today = new Date().toDateString();
+    const lastDate = this.stats.lastStudyDate;
+
+    if (!lastDate) {
+      this.stats.streakDays = 1;
+    } else if (lastDate === today) {
+      // Đã học hôm nay rồi
+    } else {
+      const yesterday = new Date();
+      yesterday.setDate(yesterday.getDate() - 1);
+      
+      if (lastDate === yesterday.toDateString()) {
+        this.stats.streakDays++;
+      } else {
+        this.stats.streakDays = 1;
+      }
+    }
+
+    this.stats.lastStudyDate = today;
+  }
+
+  // Tính điểm trung bình quiz
+  getAverageScore(): number {
+    if (this.stats.totalQuestions === 0) return 0;
+    return Math.round((this.stats.totalCorrectAnswers / this.stats.totalQuestions) * 100);
+  }
+
+  // Lấy lịch sử quiz gần đây
+  getRecentQuizzes(count: number = 10): QuizResult[] {
+    return this.stats.quizHistory.slice(0, count);
+  }
+
+  // Reset thống kê
+  async reset(): Promise<void> {
+    this.stats = { ...defaultStats };
+    await this.save();
+  }
+}
+
+export const statisticsService = new StatisticsService();

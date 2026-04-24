@@ -1,0 +1,224 @@
+import React, { useEffect, useState } from 'react';
+import { StyleSheet, ScrollView, TouchableOpacity, Alert, Text } from 'react-native';
+import { useLocalSearchParams, router } from 'expo-router';
+import * as Speech from 'expo-speech';
+import { ThemedText } from '@/components/themed-text';
+import { ThemedView } from '@/components/themed-view';
+import { StrokeOrderAnimation } from '@/components/StrokeOrderAnimation';
+import { chineseAPI } from '@/services/chineseAPI';
+import { Character } from '@/types/character';
+import { favoriteService } from '@/services/favoriteService';
+
+/**
+ * Màn hình Chi tiết chữ Hán
+ * Hiển thị thông tin đầy đủ và chức năng yêu thích
+ */
+export default function CharacterDetailScreen() {
+  const { id } = useLocalSearchParams();
+  const [character, setCharacter] = useState<Character | null>(null);
+  const [isFavorite, setIsFavorite] = useState(false);
+
+  useEffect(() => {
+    // Tìm chữ Hán theo ID
+    const foundChar = chineseAPI.getAllCharacters().find(c => c.id === id);
+    setCharacter(foundChar || null);
+
+    // Kiểm tra trạng thái yêu thích
+    if (foundChar) {
+      checkFavoriteStatus(foundChar.id);
+    }
+  }, [id]);
+
+  const checkFavoriteStatus = async (charId: string) => {
+    const isFav = await favoriteService.isFavorite(charId);
+    setIsFavorite(isFav);
+  };
+
+  const handleToggleFavorite = async () => {
+    if (!character) return;
+
+    const newStatus = await favoriteService.toggleFavorite(character.id);
+    setIsFavorite(newStatus);
+
+    // Hiển thị thông báo
+    Alert.alert(
+      newStatus ? 'Đã thêm vào yêu thích ❤️' : 'Đã xóa khỏi yêu thích',
+      newStatus ? `"${character.character}" đã được thêm vào danh sách yêu thích` : `"${character.character}" đã được xóa khỏi danh sách yêu thích`
+    );
+  };
+
+  const handleSpeak = () => {
+    if (!character) return;
+    
+    // Phát âm chữ Hán bằng giọng tiếng Trung
+    Speech.speak(character.character, {
+      language: 'zh-CN', // Mandarin Chinese
+      pitch: 1.0,
+      rate: 0.75, // Tốc độ chậm hơn để dễ nghe
+    });
+  };
+
+  if (!character) {
+    return (
+      <ThemedView style={styles.container}>
+        <ThemedText style={styles.errorText}>Không tìm thấy chữ Hán</ThemedText>
+      </ThemedView>
+    );
+  }
+
+  return (
+    <ScrollView style={styles.container}>
+      <ThemedView style={styles.content}>
+        {/* Header với nút Back */}
+        <TouchableOpacity
+          style={styles.backButton}
+          onPress={() => router.back()}
+        >
+          <ThemedText style={styles.backText}>← Quay lại</ThemedText>
+        </TouchableOpacity>
+
+        {/* Chữ Hán chính với nút phát âm */}
+        <ThemedView style={styles.mainCharacter}>
+          <Text style={styles.character}>{character.character}</Text>
+          <TouchableOpacity
+            style={styles.speakButton}
+            onPress={handleSpeak}
+            activeOpacity={0.7}
+          >
+            <Text style={styles.speakIcon}>🔊</Text>
+          </TouchableOpacity>
+        </ThemedView>
+
+        {/* Pinyin */}
+        <ThemedView style={styles.infoSection}>
+          <ThemedText style={styles.label}>📢 Phiên âm</ThemedText>
+          <ThemedText style={styles.pinyin}>{character.pinyin}</ThemedText>
+        </ThemedView>
+
+        {/* Nghĩa */}
+        <ThemedView style={styles.infoSection}>
+          <ThemedText style={styles.label}>💡 Nghĩa</ThemedText>
+          <ThemedText style={styles.meaning}>{character.vietnamese}</ThemedText>
+        </ThemedView>
+
+        {/* Hướng dẫn viết chữ Hán */}
+        <StrokeOrderAnimation character={character.character} />
+
+        {/* Ví dụ */}
+        {character.example && (
+          <ThemedView style={styles.infoSection}>
+            <ThemedText style={styles.label}>📝 Ví dụ</ThemedText>
+            <ThemedText style={styles.example}>{character.example}</ThemedText>
+          </ThemedView>
+        )}
+
+        {/* Nút Yêu thích */}
+        <TouchableOpacity
+          style={[styles.favoriteButton, isFavorite && styles.favoriteButtonActive]}
+          onPress={handleToggleFavorite}
+          activeOpacity={0.8}
+        >
+          <ThemedText style={styles.favoriteButtonText}>
+            {isFavorite ? '❤️ Đã yêu thích' : '🤍 Thêm vào yêu thích'}
+          </ThemedText>
+        </TouchableOpacity>
+      </ThemedView>
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+  content: {
+    padding: 20,
+    paddingTop: 60,
+  },
+  backButton: {
+    marginBottom: 20,
+  },
+  backText: {
+    fontSize: 16,
+    color: '#007AFF',
+  },
+  mainCharacter: {
+    alignItems: 'center',
+    paddingVertical: 40,
+    marginBottom: 30,
+    borderRadius: 20,
+    backgroundColor: '#F5F5F5',
+    position: 'relative',
+  },
+  character: {
+    fontSize: 100,
+    fontWeight: 'bold',
+    color: '#000',
+  },
+  speakButton: {
+    position: 'absolute',
+    top: 15,
+    right: 15,
+    backgroundColor: '#007AFF',
+    width: 50,
+    height: 50,
+    borderRadius: 25,
+    justifyContent: 'center',
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.25,
+    shadowRadius: 3.84,
+    elevation: 5,
+  },
+  speakIcon: {
+    fontSize: 24,
+  },
+  infoSection: {
+    marginBottom: 25,
+    padding: 20,
+    borderRadius: 15,
+    backgroundColor: 'rgba(0, 0, 0, 0.03)',
+  },
+  label: {
+    fontSize: 16,
+    fontWeight: '600',
+    marginBottom: 8,
+    opacity: 0.7,
+  },
+  pinyin: {
+    fontSize: 28,
+    fontWeight: '600',
+    color: '#007AFF',
+  },
+  meaning: {
+    fontSize: 24,
+    fontWeight: '500',
+  },
+  example: {
+    fontSize: 18,
+    lineHeight: 28,
+    fontStyle: 'italic',
+  },
+  favoriteButton: {
+    backgroundColor: '#007AFF',
+    padding: 18,
+    borderRadius: 15,
+    alignItems: 'center',
+    marginTop: 20,
+    marginBottom: 40,
+  },
+  favoriteButtonActive: {
+    backgroundColor: '#FF3B30',
+  },
+  favoriteButtonText: {
+    color: '#FFFFFF',
+    fontSize: 18,
+    fontWeight: 'bold',
+  },
+  errorText: {
+    fontSize: 18,
+    textAlign: 'center',
+    marginTop: 100,
+  },
+});

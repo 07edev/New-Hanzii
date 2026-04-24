@@ -1,0 +1,20 @@
+◇ injected env (5) from .env // tip: ⌘ override existing { override: true }
+C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\ts-node\src\index.ts:859
+    return new TSError(diagnosticText, diagnosticCodes, diagnostics);
+           ^
+TSError: ⨯ Unable to compile TypeScript:
+src/app.ts(4,20): error TS7016: Could not find a declaration file for module 'morgan'. 'C:/Users/Admin/OneDrive/Desktop/sss/sss/backend/node_modules/morgan/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/morgan` if it exists or add a new declaration (.d.ts) file containing `declare module 'morgan';`
+
+    at createTSError (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\ts-node\src\index.ts:859:12)
+    at reportTSError (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\ts-node\src\index.ts:863:19)
+    at getOutput (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\ts-node\src\index.ts:1077:36)
+    at Object.compile (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\ts-node\src\index.ts:1433:41)
+    at Module.m._compile (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\ts-node\src\index.ts:1617:30)
+    at node:internal/modules/cjs/loader:1961:10
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Admin\OneDrive\Desktop\sss\sss\backend\node_modules\ts-node\src\index.ts:1621:12)
+    at Module.load (node:internal/modules/cjs/loader:1553:32)
+    at Module._load (node:internal/modules/cjs/loader:1355:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) {
+  diagnosticCodes: [ 7016 ]
+}
